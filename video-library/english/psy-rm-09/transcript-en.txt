@@ -1,11 +1,24 @@
-Idea. Ask your class two things. How many hours did you sleep? And how did you feel this morning? The first answer is a number. The second answer is words. Number data is called quantitative data. Data in words is called qualitative data. Closed questions, such as tick one box, give quantitative data. So does counting. Open questions, where people answer in their own words, give qualitative data. So do diaries. Now think about who collected the data. If you ran the survey yourself, that is primary data. It is first-hand. If you use data someone else already collected, such as government statistics or a newspaper article, that is secondary data. These are two separate questions. One is about what the data looks like. The other is about who collected it. This question type asks you to name a type of data, define it, or give an example from the study.
-
-Method. Step one: are the data numbers or words? That decides quantitative or qualitative. Step two: did the researcher collect it? That decides primary or secondary. Step three: if asked, add an example taken from the study. The trap is calling a rating scale qualitative because it is about feelings. A rating from one to ten is a number. So it is quantitative, whatever the topic.
-
-Worked example. Here is a real exam question. Davide studies how a school ban on unhealthy food changes the attitudes of young people. He plans further research that gathers qualitative data. We must define qualitative data and give an example. It is worth two marks. Step one. Define it. Qualitative data is information in words, images or meanings, rather than numbers. Step two. The example must fit Davide. He could ask pupils an open question, such as: how do you feel about the ban? They answer in their own words, and he records what they say. A tempting wrong example is the rating from one to ten that Davide already used. That gives numbers, so it is quantitative. It would not earn the mark. Now the exam-ready answer. Qualitative data is descriptive information in words, images or meanings rather than numbers. For example, Davide could ask pupils the open question, how do you feel about the ban on unhealthy food, and record what they say. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to call a researcher's own recordings secondary data. Secondary data already existed. Someone else collected it earlier. If the researcher collected it for this study, it is primary.
-
-Your turn. Now you try. Rocio is studying one patient with an alcohol addiction. She recorded the units of alcohol the patient drank each month. Describe what quantitative data means, using an example from her case study. Write your answer, then choose Continue to Answer.
-
-Answer. Quantitative data is data in numbers. Here the example is the units of alcohol. In March the patient drank two hundred and ninety eight units. That is a number, so it is quantitative. A common wrong answer is to point to the recorded conversations. Those are words, so they are qualitative. The table of units is the quantitative part. Choosing the conversations loses the example mark. So decide numbers or words. Decide who collected it. Then give an example from the study.
+Think of your school report. It says you got eighteen marks in maths. Then your teacher writes: she helps her friends. What is different about these two?
+One is a number. One is words. Data means the facts a researcher collects. Numbers are quantitative data. Words are qualitative data.
+Now think of cooking. Your mother picks mint from her own pot. Or she buys chutney that someone else already made. Data is like that.
+Primary data is collected by the researcher, first hand. Secondary data already exists, because someone else collected it.
+Copy these. In the exam, you write: Quantitative data is data that can be counted or measured numerically.
+And: Qualitative data is data that is gathered in the form of words, descriptions or images.
+A real exam example. Kayla used an online questionnaire. That is primary data, because she collected it. She also used two newspaper articles. Those are secondary data.
+Another one. Juliet asked students herself. So she gathered primary data directly from the seventeen year old students.
+Step one. Ask: numbers or words? That tells you quantitative or qualitative.
+Step two. Ask: did the researcher collect it? That tells you primary or secondary.
+Step three. If the question asks for an example, take one from the story in the question.
+Exam trap! A rating from one to ten is about feelings, but it is still a number. So it is quantitative, not qualitative.
+Second trap. A researcher's own recordings are not secondary. If she collected them for this study, they are primary.
+A real exam question, June twenty twenty-five, Paper two. Davide studies attitudes to unhealthy food. Now he wants qualitative data. Define what is meant by qualitative data. Use an example. Two marks.
+Two marks means two things. First say it is not numbers, it is descriptions. Then give an example, like open questions that collect opinions.
+Now see the mark scheme.
+Take a moment... and read the mark scheme.
+A definition with no example gets only one mark out of two. So never stop after the first part.
+Your turn! June twenty twenty-four, Paper two. Rocio studies a patient who has an addiction to alcohol. She records their talks and counts the units of alcohol. Describe, using an example, what is meant by quantitative data. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Quantitative data is data that can be counted or measured numerically. That is the first mark.
+Then the example, such as measuring the alcohol consumed by the patient each week in units.
+Do not use the conversations. They are words, so they are qualitative. Use the units of alcohol, because those are numbers you can count.
+Remember. Numbers or words. Who collected it. Then an example.

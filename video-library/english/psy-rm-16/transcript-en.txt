@@ -1,11 +1,24 @@
-Idea. Line up your class by height. The person in the middle gives the median height. The median is the middle value when all the values are put in order, from smallest to largest. With an odd number of values, there is one middle value. With an even number, there are two middle values. The median is halfway between them. Add the two and divide by two. To find the middle position, use the number of values. Five values: the third is the middle. Nine values: the fifth. Ten values: halfway between the fifth and sixth. The median is not affected by extreme values. This question type says calculate the median, or describe how you would find it.
-
-Method. Step one: write all the values in order, smallest to largest. This usually earns a mark. Step two: find the middle position. Step three: if there are two middle values, add them and halve. The trap is skipping the ordering. The middle of the unordered list is not the median.
-
-Worked example. Here is a real exam question. Quentin tests the capacity of short-term memory. Ten people see twenty objects, then recall as many as they can. We calculate the median number of objects recalled. It is worth two marks. Here are the ten scores as printed. They are not in order, so the middle of this list is not the median. Step one. Put them in order, smallest first. Six, seven, eight, eight, eight, nine, nine, ten, ten, eleven. Count them: ten values, so none are missing. Step two. Find the middle. With ten values, the middle is between the fifth and sixth. The fifth value is eight. The sixth value is nine. Step three. There are two middle values, so go halfway. Eight plus nine is seventeen. Seventeen divided by two is eight point five. A tempting wrong route is to take the middle of the list as printed. The fifth and sixth printed values are six and seven. That gives six point five. But the values were not in order, so it is wrong. Now the exam-ready answer. In order, the scores are six, seven, eight, eight, eight, nine, nine, ten, ten, eleven. The middle values are eight and nine. The median is eight plus nine, divided by two, which is eight point five. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to pick one of the two middle values. Take two, four, six and ten. The middle values are four and six. The median is five, halfway between them. Picking six is wrong.
-
-Your turn. Now you try. This one has no data at all. You must describe, in words, how you would find a median score. Write your answer, then choose Continue to Answer.
-
-Answer. First, put the scores in order, from smallest to largest. Here is an example: five, two, nine and three. In order, they are two, three, five and nine. Second, pick the middle score. If there are two middle scores, add them together and divide by two. Here, the middle scores are three and five. Three plus five is eight, and eight divided by two is four. A common wrong answer is to add all the scores and divide by how many there are. That describes the mean, not the median. It does not mention putting the scores in order or finding the middle, so it loses the marks. So order the values. Find the middle. If there are two, add them and halve.
+Think of your class lining up by height, from the shortest child to the tallest. Who is standing right in the middle?
+That child is the median. The median is the middle value, when all the values are put in order. Order means from smallest to biggest.
+Now try numbers. Nine, three, twelve, five and eight. In order they are three, five, eight, nine, twelve. The middle one is eight.
+But what if there are four numbers? Two, four, six and ten. Now there are two in the middle, four and six. Halfway between them is five.
+Copy these. When you describe it, you write: Put all the scores in rank order and work out the middle number. Rank order just means smallest to biggest.
+Then you add: if the middle is between two numbers, add them together and divide by two.
+Here is a real calculation from an exam. Seven scores in rank order. Eighteen, twenty four, twenty nine, thirty, thirty one, thirty five, thirty eight. The middle one is thirty.
+Another one has two middle values, fifteen and sixteen. Add them and halve. You get fifteen point five.
+Step one. Write every value again, in rank order. This ordering earns a mark by itself.
+Step two. Count your list, so nothing is missing. Then find the middle.
+Step three. If there are two middle numbers, add them together and divide by two.
+Exam trap! Do not take the middle before you order. Look at seven, three, nine, five, eight. The middle one here is nine. That is wrong. In order, the median is seven.
+Second trap. With two middle values, do not just pick one. In two, four, six, ten, the answer is not six. It is five.
+A real exam question, June twenty twenty-three, Paper two. Quentin tests short-term memory. Ten people try to recall objects. Calculate the median for the number of objects recalled. Two marks.
+First put them in order. Six, seven, eight, eight, eight, nine, nine, ten, ten, eleven. Ten values, so none are missing.
+The middle is between the fifth and sixth values. Those are eight and nine. Add them, divide by two, and you get eight point five.
+Now see the mark scheme.
+Take a moment... and read the mark scheme.
+If you used the list as printed, the middle pair would be six and seven. That is the wrong answer.
+Your turn! June twenty nineteen, Paper two. This one has no numbers at all. Describe how you would find a median score. Two marks, so say two things.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. First, put all the scores in rank order and work out the middle number. That is one mark.
+Second, if the middle is between two numbers, add them together and divide by two. That is the other mark.
+Remember. Order first, then the middle. Two middles? Add and halve.

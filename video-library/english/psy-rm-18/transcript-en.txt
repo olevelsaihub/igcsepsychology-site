@@ -1,11 +1,23 @@
-Idea. Two football teams each score three goals a game on average. Team A scores two, three, three and four. Team B scores nought, one, five and six. The average is the same, but Team B is more spread out. How spread out data are is called dispersion. The range is one way to measure it. The range is the highest value minus the lowest value. Team A: four minus two is two. Team B: six minus nought is six. The range is one number, not two. Use only the data set the question names. It might be one column, or one group. Quiz A scores are four, nine and six: range five. Quiz B scores are twenty, twenty two and thirty: range ten. If the question names Quiz B, the answer is ten. One extreme value can make the range large. This question type says calculate the range for one set of data. The set might be a column in a table, or the ages in the study.
-
-Method. Step one: find the highest value in the named data set. Step two: find the lowest value in the same set. Step three: subtract the lowest from the highest. Write the units if the data have them, such as marks or years. The trap is using the first and last values in the list. They are not always the highest and lowest. Search the whole set for the biggest and the smallest.
-
-Worked example. Here is a real exam question. Davina studies homework time and test scores. We calculate the range for the end of topic test scores. It is worth one mark. Step one. Find the highest test score. Looking across all ten scores, the highest is thirty, for participant G. Step two. Find the lowest test score. The lowest is nine, for participant F. Step three. Subtract. Thirty minus nine is twenty one. The range is twenty one marks. A tempting wrong route is to use the homework time column. Its highest value is eighty and its lowest is fifteen, so sixty five. But the question asks for test scores, so that column is wrong. Now the exam-ready answer. The highest test score is thirty and the lowest is nine. Thirty minus nine equals twenty one. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to write the range as two numbers, such as nine to thirty. The range is one number. Subtract, and give twenty one.
-
-Your turn. Now you try. Savannah asks people about music and happiness. Her participants were aged between eighteen and sixty five. Calculate the range for the age of all participants. Write your answer, then choose Continue to Answer.
-
-Answer. All participants means the whole sample, aged eighteen to sixty five. The youngest is eighteen, and the oldest is sixty five. Sixty five minus eighteen is forty seven years. A common wrong answer is seven, from twenty five minus eighteen. That uses only the youngest third of the sample. The question asks about all participants, so the oldest age, sixty five, must be used. So find the highest and the lowest in the named set. Then subtract. Check that your answer is one number, and add the units.
+Think of two football teams in your street. Team A scores two, three, three and four goals. Team B scores nought, one, five and six. Both average three goals. So what is different?
+Team B is more spread out. The range measures how spread out numbers are. Take the biggest number and subtract the smallest. Highest minus lowest.
+Think of your class. The youngest child and the oldest child. The gap between their ages is the range. It is one number. It is not two numbers.
+Copy these. The command word is Calculate. The word range tells you to do one subtraction. Highest value, take away lowest value.
+Here is how the mark scheme shows it. It writes Calculation, then the take away. Thirty eight minus sixteen. The answer is twenty two, and that earns the mark.
+Another one from a real paper. Nineteen minus thirteen. The range is six.
+Two more from real papers, with bigger numbers. Nine hundred and thirty one minus two hundred and seventy one is six hundred and sixty. Big numbers, same easy step.
+And thirty two minus twenty four is eight. The bigger number always goes first, so your answer never goes below zero.
+Step one. Find the right set of numbers. The question names it, like one column in a table, or one group.
+Step two. Look at every number. Circle the highest and the lowest.
+Step three. Subtract the lowest from the highest, and write one number.
+Exam trap! Do not just take the first and last numbers. Look at five, nine, two, seven. The highest is nine and the lowest is two. So the range is seven.
+Another trap. Writing nine to thirty. Those are only the two ends. Subtract them, and give one number.
+A real exam question, June twenty twenty-five, Paper two. Davina compares homework time with test scores. Calculate the range for the end of topic test scores. One mark.
+Use the test scores, not the minutes. The highest score is thirty. The lowest score is nine. Thirty take away nine is twenty one.
+Now see the mark scheme.
+Take a moment... and read the mark scheme.
+If you used the minutes column, you would get eighty minus fifteen. That is the wrong set of numbers, so no mark.
+Your turn! June twenty twenty-four, Paper two. Savannah studies music and happiness. Calculate the range for the age of all participants. Participants means the people in the study. One mark.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. All participants means everyone. The oldest is sixty five and the youngest is eighteen. Sixty five minus eighteen is forty seven.
+Do not use twenty five. That is only one part of the group.
+Remember. Range means highest take away lowest. Use the right set, and give one number.
