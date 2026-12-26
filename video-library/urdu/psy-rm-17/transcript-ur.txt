@@ -1,11 +1,21 @@
-Idea۔ آپ کی class pizza topping کے لیے vote کرتی ہے۔ Cheese کو تین votes ملتے ہیں، pepperoni کو چھ، اور vegetables کو دو۔ سب سے مقبول choice mode ہے۔ Mode وہ value ہے جو سب سے زیادہ بار آئے۔ یہاں mode pepperoni ہے، چھ نہیں۔ چھ تو یہ بتاتا ہے کہ وہ کتنی بار آیا۔ Numbers میں ہر value کی tally بنائیں۔ scores تین، پانچ، تین، آٹھ، تین اور پانچ لیں۔ تین، تین بار آتا ہے۔ پانچ دو بار۔ آٹھ ایک بار۔ تو mode تین ہے۔ data کے set میں دو modes ہو سکتے ہیں، اگر دو values سب سے زیادہ بار آنے میں برابر ہوں۔ کوئی mode بھی نہ ہو سکتا ہے، اگر ہر value ایک بار آئے۔ Mode پر extreme values کا اثر نہیں پڑتا۔ اس question type میں کہا جاتا ہے: calculate the mode، یا state کریں کہ آپ mode کیسے نکالیں گے۔
-
-Method۔ پہلا step: question کے بتائے گئے data set میں ہر value کی tally بنائیں کہ وہ کتنی بار آئی۔ دوسرا step: سب سے زیادہ count والی value چنیں۔ تیسرا step: value بتائیں، count نہیں۔ tally سے دہرائی گئی value نظر سے نہیں چھوٹتی۔ trap value کی جگہ frequency بتانا ہے۔ پانچ تین بار آئے تو mode پانچ ہے، تین نہیں۔
-
-Worked Example۔ یہ ایک real exam question ہے۔ Davide school ban سے پہلے اور بعد unhealthy food کے بارے میں attitudes study کرتا ہے۔ دس نوجوان اپنے attitude کو ایک سے دس تک rate کرتے ہیں۔ ہم ban سے پہلے کی ratings کا mode calculate کرتے ہیں۔ اس کا ایک mark ہے۔ پہلا step۔ صحیح column لیں۔ یہ ban سے پہلے کی دس ratings ہیں۔ ban کے بعد کی ratings نظر انداز کریں۔ دوسرا step۔ ہر rating کی tally بنائیں۔ چار ایک بار۔ چھ ایک بار۔ سات چار بار۔ آٹھ دو بار۔ نو ایک بار۔ دس ایک بار۔ total check کریں۔ ایک plus ایک plus چار plus دو plus ایک plus ایک، دس، یعنی participants کی تعداد۔ تیسرا step۔ سب سے زیادہ count چنیں۔ سات سب سے زیادہ بار آتا ہے، چار بار۔ تو mode سات ہے۔ ایک tempting غلط answer چار ہے۔ سات چار بار آتا ہے، مگر چار frequency ہے۔ Mode خود value ہے، اس لیے answer سات ہے۔ اب exam-ready answer۔ Mode سات ہے۔ یہ چار بار آتا ہے، کسی بھی دوسری rating سے زیادہ۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک common mistake غلط column استعمال کرنا ہے۔ Davide کے table میں ban کے بعد کی ratings کا mode پانچ ہے۔ وہ after column ہے۔ question ban سے پہلے کا پوچھتا تھا، اس لیے answer سات ہے۔
-
-Your Turn۔ اب آپ کوشش کریں۔ اس میں کوئی table نہیں۔ آپ کو state کرنا ہے کہ data کے set میں mode کیسے نکالیں گے۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ یہ ایک مثال ہے۔ scores دو، تین، تین، پانچ، تین اور سات ہیں۔ ان کی tally بنائیں۔ تین، تین بار آتا ہے۔ باقی ہر score ایک بار۔ answer یہ ہے کہ وہ value ڈھونڈیں جو سب سے زیادہ بار آئے۔ اس کے لیے ہر value کی tally بنا سکتے ہیں۔ یہاں mode تین ہے۔ ایک عام غلط answer یہ ہے کہ values کو order میں رکھ کر بیچ والی چنیں۔ یہ median کی وضاحت ہے۔ Mode اس بارے میں ہے کہ value کتنی بار آتی ہے، اس کی position کے بارے میں نہیں۔ اس لیے mark ضائع ہوتا ہے۔ تو ہر value کی tally بنائیں۔ سب سے زیادہ count ڈھونڈیں۔ value بتائیں۔ یہی method الفاظ پر بھی چلتا ہے، جیسے سب سے مقبول pizza topping۔
+آپ کی class pizza کے لیے vote کرتی ہے۔ pizza میں Cheese کے three votes۔ Pepperoni کے six۔ Vegetable کے two۔ سب سے popular کون سا ہے؟
+Pepperoni۔ سب سے popular choice ہی mode ہے۔ mode وہ چیز ہے جو سب سے زیادہ بار آئے۔ تو mode pepperoni ہے، six نہیں۔
+اب numbers۔ ایک score ہے three, five, three, eight, three, five۔ Data مطلب collect کیے ہوئے numbers یا answers۔ Three، three times آتا ہے، تو mode ہے three۔
+کبھی two numbers کا tie ہو جاتا ہے۔ دیکھیں two, two, five, five, seven۔ یہاں two modes ہیں، two اور five۔ اور one, two, three, four میں کچھ repeat نہیں ہوتا۔ تو کوئی mode نہیں۔
+یہ sentence لکھ لیں۔ ایک question کہتا ہے، state how you would find the mode۔ State مطلب بس بتا دیں۔ You would find the data point that occurs the most often in the set of data you have gathered.
+Data point بس ایک value ہے۔ Occurs مطلب آنا۔
+Bazaar میں shoe shop سوچیں۔ جو size shopkeeper بار بار بیچتا ہے، وہی mode ہے۔ وہ sizes جمع نہیں کرتا۔ بس دیکھتا ہے most کون سا آتا ہے۔
+Step one۔ Question والا set ڈھونڈیں۔ وہ before ہو سکتا ہے، after نہیں۔
+Step two۔ ہر value کی tally کریں۔ Tally مطلب ہر بار دیکھنے پر ایک چھوٹا mark لگانا۔
+Step three۔ سب سے زیادہ marks والی value لیں، اور وہ value لکھیں۔
+Exam trap! کتنی بار آیا، وہ مت لکھیں۔ ایک paper میں patient two weeks میں seventy nine units پیتا ہے۔ Answer ہے seventy nine، two نہیں۔
+Scheme کہتی ہے، reject all other answers۔ اور middle value median ہے، mode نہیں۔
+ایک real exam question، June twenty twenty-five، Paper two۔ Ten young لوگ unhealthy food کھانے کو rate کرتے ہیں، school ban سے before اور after۔ Calculate the mode for attitude towards eating unhealthy food before the ban. One mark۔
+صرف before والی row لیں۔ Seven four times آتا ہے۔ Eight twice۔ باقی سب once۔ تو mode ہے seven۔
+اب mark scheme دیکھیں۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+after والی row میں five سب سے زیادہ ہے۔ لیکن question before پوچھتا ہے، تو five غلط ہے۔
+اب آپ کی باری! June twenty twenty-three، Paper two۔ Quentin، ten لوگوں کو twenty objects دکھاتا ہے، پھر پوچھتا ہے کیا یاد ہے۔ Calculate the mode for the number of objects recalled. Recalled مطلب یاد کیے۔ One mark۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ Eight three times آتا ہے، باقی سب سے زیادہ۔ تو mode ہے eight۔
+یاد رکھیں۔ mode وہ value ہے جو occurs the most often۔ value لکھیں، کتنی بار نہیں۔

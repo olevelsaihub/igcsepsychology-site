@@ -1,11 +1,24 @@
-Idea۔ اپنی class کو height کے مطابق قطار میں کھڑا کریں۔ بیچ والا شخص median height دیتا ہے۔ Median، تمام values کو چھوٹی سے بڑی ترتیب میں رکھنے پر بیچ کی value ہے۔ values کی تعداد odd ہو تو ایک middle value ہوتی ہے۔ even ہو تو دو middle values ہوتی ہیں۔ Median ان کے بالکل بیچ میں ہے۔ دونوں کو add کریں اور دو سے divide کریں۔ middle position نکالنے کے لیے values کی تعداد استعمال کریں۔ پانچ values: تیسری middle ہے۔ نو values: پانچویں۔ دس values: پانچویں اور چھٹی کے بیچ۔ Median پر extreme values کا اثر نہیں پڑتا۔ اس question type میں کہا جاتا ہے: calculate the median، یا describe کریں کہ آپ اسے کیسے نکالیں گے۔
-
-Method۔ پہلا step: تمام values کو چھوٹی سے بڑی order میں لکھیں۔ اس پر عموماً mark ملتا ہے۔ دوسرا step: middle position نکالیں۔ تیسرا step: دو middle values ہوں تو انہیں add کر کے آدھا کریں۔ trap ordering چھوڑ دینا ہے۔ unordered list کا بیچ median نہیں ہوتا۔
-
-Worked Example۔ یہ ایک real exam question ہے۔ Quentin short-term memory کی capacity test کرتا ہے۔ دس لوگ بیس objects دیکھتے ہیں، پھر جتنے یاد ہوں recall کرتے ہیں۔ ہم recall کیے گئے objects کا median calculate کرتے ہیں۔ اس کے دو marks ہیں۔ یہ دس scores ویسے ہی ہیں جیسے چھپے ہیں۔ یہ order میں نہیں، اس لیے اس list کا بیچ median نہیں ہے۔ پہلا step۔ انہیں order میں رکھیں، چھوٹا پہلے۔ چھ، سات، آٹھ، آٹھ، آٹھ، نو، نو، دس، دس، گیارہ۔ گنیں: دس values، یعنی کوئی کم نہیں۔ دوسرا step۔ middle نکالیں۔ دس values کے ساتھ middle پانچویں اور چھٹی کے بیچ ہے۔ پانچویں value آٹھ ہے۔ چھٹی value نو ہے۔ تیسرا step۔ دو middle values ہیں، اس لیے بیچ میں جائیں۔ آٹھ plus نو، سترہ۔ سترہ تقسیم دو، آٹھ اعشاریہ پانچ۔ ایک tempting غلط راستہ چھپی ہوئی list کا بیچ لینا ہے۔ چھپی ہوئی پانچویں اور چھٹی values چھ اور سات ہیں۔ اس سے چھ اعشاریہ پانچ ملتا ہے۔ مگر values order میں نہیں تھیں، اس لیے یہ غلط ہے۔ اب exam-ready answer۔ order میں scores چھ، سات، آٹھ، آٹھ، آٹھ، نو، نو، دس، دس، گیارہ ہیں۔ middle values آٹھ اور نو ہیں۔ Median برابر آٹھ plus نو، تقسیم دو، یعنی آٹھ اعشاریہ پانچ ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک common mistake دو middle values میں سے ایک چن لینا ہے۔ دو، چار، چھ اور دس لیں۔ middle values چار اور چھ ہیں۔ Median پانچ ہے، ان کے بالکل بیچ میں۔ چھ چننا غلط ہے۔
-
-Your Turn۔ اب آپ کوشش کریں۔ اس میں کوئی data نہیں۔ آپ کو الفاظ میں describe کرنا ہے کہ median score کیسے نکالیں گے۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ پہلے scores کو چھوٹے سے بڑے order میں رکھیں۔ مثال: پانچ، دو، نو اور تین۔ order میں یہ دو، تین، پانچ اور نو ہیں۔ دوسرے، middle score چنیں۔ دو middle scores ہوں تو انہیں add کر کے دو سے divide کریں۔ یہاں middle scores تین اور پانچ ہیں۔ تین plus پانچ، آٹھ، اور آٹھ تقسیم دو، چار۔ ایک عام غلط answer سارے scores add کر کے ان کی تعداد سے divide کرنا ہے۔ یہ mean ہے، median نہیں۔ اس میں scores کو order میں رکھنے یا middle ڈھونڈنے کا ذکر نہیں، اس لیے marks ضائع ہوتے ہیں۔ تو values کو order میں رکھیں۔ middle ڈھونڈیں۔ دو ہوں تو add کر کے آدھا کریں۔
+سوچیں آپ کی class height سے line میں کھڑی ہے، shortest بچے سے tallest تک۔ بالکل middle میں کون ہے؟
+وہی بچہ median ہے۔ median middle value ہے، جب ساری values order میں لگی ہوں۔ order مطلب smallest سے biggest۔
+اب numbers دیکھیں۔ Nine, three, twelve, five, eight۔ order میں ہیں three, five, eight, nine, twelve۔ middle والا ہے eight۔
+لیکن چار numbers ہوں تو؟ Two, four, six, ten۔ اب middle میں two ہیں، four اور six۔ ان کے Halfway ہے five۔
+یہ لکھ لیں۔ Describe کریں تو لکھیں: Put all the scores in rank order and work out the middle number۔ rank order مطلب smallest سے biggest۔
+پھر لکھیں: if the middle is between two numbers, add them together and divide by two۔
+یہ exam کی real calculation ہے۔ Seven scores rank order میں۔ Eighteen, twenty four, twenty nine, thirty, thirty one, thirty five, thirty eight۔ middle والا ہے thirty۔
+ایک اور میں two middle values ہیں، fifteen اور sixteen۔ add کریں اور half کریں۔ Answer ہے fifteen point five۔
+Step one۔ ہر value دوبارہ لکھیں، rank order میں۔ صرف اس ordering کا ایک mark ہے۔
+Step two۔ اپنی list count کریں، کچھ miss نہ ہو۔ پھر middle ڈھونڈیں۔
+Step three۔ اگر two middle numbers ہوں، تو add کریں اور two سے divide کریں۔
+Exam trap! order کرنے سے پہلے middle مت لیں۔ دیکھیں seven, three, nine, five, eight۔ یہاں middle میں nine ہے۔ یہ غلط ہے۔ order میں median ہے seven۔
+دوسرا trap۔ two middle values میں سے ایک مت اٹھائیں۔ two, four, six, ten میں answer six نہیں۔ وہ five ہے۔
+ایک real exam question، June twenty twenty-three، Paper two۔ Quentin short-term memory test کرتا ہے۔ Ten لوگ objects recall کرتے ہیں۔ Calculate the median for the number of objects recalled. Two marks۔
+پہلے order میں لگائیں۔ Six, seven, eight, eight, eight, nine, nine, ten, ten, eleven۔ Ten values ہیں، کوئی miss نہیں۔
+middle، fifth اور sixth value کے بیچ ہے۔ وہ eight اور nine ہیں۔ Add کریں، two سے divide کریں، answer eight point five۔
+اب mark scheme دیکھیں۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+printed list ہی use کرتے تو middle pair six اور seven آتا۔ وہ غلط answer ہے۔
+اب آپ کی باری! June twenty nineteen، Paper two۔ اس میں کوئی numbers نہیں۔ Describe how you would find a median score. Two marks، تو two باتیں بتائیں۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ پہلے، put all the scores in rank order and work out the middle number۔ یہ one mark ہے۔
+دوسرا، if the middle is between two numbers, add them together and divide by two۔ یہ دوسرا mark ہے۔
+یاد رکھیں۔ Order پہلے، پھر middle۔ Two middle ہوں؟ add کر کے half کریں۔

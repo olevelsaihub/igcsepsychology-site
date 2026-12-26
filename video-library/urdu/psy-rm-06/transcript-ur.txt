@@ -1,11 +1,22 @@
-Idea۔ ڈاکٹر کے پاس آپ tick boxes والا form بھر سکتے ہیں۔ یا ڈاکٹر بس آپ سے سوال پوچھ کر بات کر سکتا ہے۔ Researchers بھی یہی کرتے ہیں۔ Questionnaire لکھے ہوئے سوالات کا مجموعہ ہے۔ Interview وہ ہے جس میں researcher آمنے سامنے یا phone پر سوال پوچھتا ہے۔ دونوں self-report methods ہیں، کیونکہ لوگ اپنے بارے میں خود بتاتے ہیں۔ Closed-ended سوالات کے جواب کے options مقرر ہوتے ہیں، جیسے tick boxes یا rating scale۔ یہ quantitative data دیتے ہیں، یعنی numbers۔ Open-ended سوالات میں لوگ اپنے الفاظ میں جواب دیتے ہیں۔ یہ qualitative data دیتے ہیں، یعنی الفاظ میں descriptions۔ Interviews کی تین قسمیں ہیں۔ Structured interview میں سب کے لیے وہی پہلے سے طے سوالات اسی ترتیب سے ہوتے ہیں۔ Semi-structured interview میں کچھ طے شدہ سوالات ہوتے ہیں اور follow-up پوچھنے کی آزادی۔ Unstructured interview کسی موضوع پر گفتگو جیسا ہوتا ہے، بغیر مقررہ سوالات کے۔ Self-report کی weaknesses ہیں۔ لوگ ایسے جواب دے سکتے ہیں جو انہیں اچھا دکھائیں۔ یہ social desirability bias ہے۔ وہ کسی سوال کو غلط بھی سمجھ سکتے ہیں۔ اس قسم کا سوال آپ سے کہتا ہے کہ سوال یا interview کی قسم کا نام لیں، define کریں یا لکھیں، یا explain کریں کہ وہ study کے لیے کیوں مناسب ہے۔
-
-Method۔ پہلا step، طے کریں کہ کون سا format یا question type بیان ہوا ہے۔ مقررہ options کا مطلب closed یا structured۔ آزاد جواب کا مطلب open یا unstructured۔ دوسرا step، اسے اس data سے جوڑیں جو وہ دیتا ہے، numbers یا words۔ تیسرا step، اپنا point study کے موضوع پر apply کریں۔ بارہ marks کی evaluation کے لیے، method describe کریں، اسے نامزد study پر apply کریں، strengths اور weaknesses دیں، پھر justified conclusion۔ مختصر سوالات میں trap یہ ہے کہ closed سوال بغیر جواب کے options کے لکھ دیں۔ وہ closed نہیں ہے۔
-
-Worked Example۔ یہ ایک اصل exam question ہے۔ Jason questionnaire استعمال کرے گا یہ دیکھنے کے لیے کہ مختلف عمروں کے لوگ social media مختلف طرح استعمال کرتے ہیں یا نہیں۔ ہمیں اس کے لیے ایک open-ended اور ایک closed-ended سوال لکھنا ہے۔ یہ دو marks کا ہے۔ پہلا step۔ Closed سوال کو مقررہ جواب کے options چاہییں۔ اسے موضوع پر رکھیں، social media کا استعمال۔ کتنی بار، tick boxes کے طور پر دیں۔ دوسرا step۔ Open سوال لوگوں کو اپنے الفاظ میں جواب دینے دیتا ہے۔ کیوں یا کیسے پوچھیں۔ مثال کے طور پر، آپ social media کیوں استعمال کرتے ہیں؟ ایک پرکشش مگر غلط راستہ closed سوال بغیر options کے لکھنا ہے۔ آپ social media کتنی بار استعمال کرتے ہیں؟ Tick boxes یا scale کے بغیر یہ open لگتا ہے۔ تو ہمیشہ options دکھائیں۔ اب exam کے لیے تیار answer۔ Open: آپ social media کیوں استعمال کرتے ہیں؟ Closed: آپ social media کتنی بار استعمال کرتے ہیں، تین tick boxes کے ساتھ، ایک گھنٹے سے کم، ایک سے تین گھنٹے، روزانہ تین گھنٹے سے زیادہ۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی open-ended کو interview کی قسم کہنا ہے۔ Open اور closed سوالات کو بیان کرتے ہیں۔ Structured اور unstructured interviews کو۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Jamie نے شخصیت اور obedience کے بارے میں open-ended اور closed-ended سوالات والا questionnaire استعمال کیا۔ Describe کریں کہ Jamie نے open-ended سوالات کیوں استعمال کیے ہوں گے، ایک وجہ۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ Open-ended سوالات لوگوں کو اپنے الفاظ میں جواب دینے دیتے ہیں۔ تو Jamie کو تفصیلی، qualitative data ملتا۔ مثال کے طور پر، لوگ بتا سکتے تھے کہ انہوں نے کسی authority figure کی بات کیوں مانی۔ اس سے ان کی شخصیت کی زیادہ مکمل تصویر ملتی ہے۔ ایک عام غلط جواب کہتا ہے کہ open-ended سوالات تیز اور compare کرنے میں آسان ہیں۔ یہ closed سوالات کی بات ہے۔ Open جوابات ہر شخص کے لیے مختلف ہوتے ہیں، اس لیے compare کرنا مشکل ہے۔ اس سے mark ضائع ہو جاتا ہے۔ تو format ڈھونڈیں۔ اسے اس کے data سے جوڑیں۔ اسے موضوع پر apply کریں۔
+Doctor کے پاس آپ form پر boxes tick کرتے ہیں۔ یا doctor بس آپ سے talk کرتا ہے۔ Researchers بھی یہی کرتے ہیں۔ لکھے ہوئے questions کا set questionnaire ہے۔ کوئی بندہ پوچھے تو interview ہے۔
+جب answers fixed ہوں، جیسے tick boxes، تو exam میں لکھیں: closed-ended question۔ اس سے numbers ملتے ہیں۔ لکھیں: quantitative data۔
+اب ایک question بغیر boxes کے۔ آپ جو چاہیں say کریں۔ Exam میں لکھیں: an open-ended question lets people answer freely using their own words۔ اس سے qualitative data ملتا ہے، مطلب words۔
+Interview سخت بھی ہو سکتا ہے اور کھلا بھی۔ سب کے لیے ایک ہی set questions کی list، یہ structured interview ہے۔ لکھیں: predetermined questions۔ مطلب پہلے سے طے۔
+ایسی chat جس میں questions ساتھ ساتھ بنیں، وہ unstructured interview ہے۔ لکھیں: not pre planned۔ بیچ میں semi-structured interview ہے، کچھ set questions اور کچھ نئے۔
+ایک real study نے یہی کیا۔ Schaffer and Emerson نے thirty seven mothers سے ان کے homes میں بات کی۔ وہ ہر four weeks بعد گئے، twelve months تک۔ mothers نے اپنے babies کو اپنے words میں بتایا۔ یہ rich، detailed information ہے۔
+یہ pairs لکھ لیں۔ یہ تقریباً ہر ایسے question میں help کرتے ہیں۔ Closed کے ساتھ quantitative data۔ Open کے ساتھ qualitative data۔
+ایک کمزوری۔ لوگ اچھا دکھنے والا answer دیتے ہیں۔ ایک child کہتا ہے، میں ہمیشہ homework کرتا ہوں۔ لکھیں: social desirability bias۔
+Step one۔ Format پہچانیں۔ Fixed choices یا free answers؟ Set questions یا chat؟ Question آہستہ پڑھیں، اور یہ clues underline کریں۔
+Step two۔ اسے data سے link کریں، numbers یا words۔
+Step three۔ اپنے answer میں study کا topic use کریں۔ Twelve marks میں اچھے برے points دیں، پھر judge کریں۔
+Exam trap! بغیر choices کے closed question، closed نہیں ہوتا۔ ہمیشہ نیچے choices لکھیں۔
+ایک اور trap۔ Open-ended کوئی interview کی قسم نہیں۔ Open اور closed، questions کے لیے ہیں۔
+ایک real exam question، June twenty twenty-four، Paper two۔ Jason کی study social media use اور age پر ہے۔ ایک open-ended اور ایک closed-ended question دیں جو وہ use کرے۔ Two marks۔
+open والے میں why پوچھیں۔ closed والے میں پوچھیں کتنے hours، اور hours کے boxes دیں۔ دونوں social media پر رہیں۔
+اب mark scheme دیکھیں۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-two، Paper two۔ Jamie کی study personality اور obedience پر ہے۔ Describe one reason why Jamie may have used open-ended questions۔ Two marks۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ پہلے idea۔ Open-ended questions let people answer freely using their own words and thoughts۔
+پھر Jamie۔ So Jamie could gather detailed information about why people felt they did or did not obey۔
+یاد رکھیں۔ پہلے idea، پھر study۔ Two marks، two parts۔

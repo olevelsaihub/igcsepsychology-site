@@ -1,11 +1,23 @@
-Idea۔ ایک pizza آٹھ slices میں کٹا ہے اور آپ دو کھاتے ہیں۔ آپ نے آٹھ میں سے دو کھائے۔ یہ fraction ہے۔ Fraction، whole کے اوپر لکھا ہوا part ہوتا ہے۔ دو part ہے، آٹھ whole، تو fraction ہے دو eighths۔ ہم fractions کو simplify کرتے ہیں۔ اوپر اور نیچے کو highest common factor سے divide کریں، یعنی وہ سب سے بڑا number جو دونوں میں جائے۔ دو اور آٹھ کے لیے یہ دو ہے۔ تو دو eighths، ایک quarter بن جاتا ہے۔ Lowest form کا مطلب ہے کہ اسے اور simplify نہیں کیا جا سکتا۔ condition غور سے پڑھیں۔ More than ten میں دس شامل نہیں۔ scores چار، آٹھ، دس، بارہ اور پندرہ لیں۔ More than ten کا مطلب صرف بارہ اور پندرہ ہے۔ اس question type میں کہا جاتا ہے: calculate how many, as a fraction of all۔ آپ group گنتے ہیں، total نکالتے ہیں، اور group کو total کے اوپر lowest form میں لکھتے ہیں۔
-
-Method۔ پہلا step: بیان کیے گئے group میں کتنے ہیں گنیں، اور exact condition check کریں۔ دوسرا step: total نکالیں، یعنی پورا group۔ تیسرا step: group کو total کے اوپر لکھیں، پھر پوری طرح simplify کریں۔ trap fraction کو الٹا لکھنا ہے۔ group اوپر جاتا ہے۔ total نیچے۔
-
-Worked Example۔ یہ ایک real exam question ہے۔ John depression کے لیے نئی drug test کرتا ہے۔ Placebo ایک dummy pill ہے جس میں کوئی active drug نہیں ہوتی۔ ہم calculate کرتے ہیں کہ placebo لینے والے patients، all patients کا کتنا fraction ہیں، lowest form میں۔ اس کے دو marks ہیں۔ یہ groups ہیں۔ Condition A میں بیس patients تھے، placebo کے ساتھ۔ Condition B میں چالیس تھے، drug کے ساتھ۔ All patients ساٹھ ہیں۔ پہلا step۔ group placebo patients ہیں: بیس۔ دوسرا step۔ total all patients ہیں: ساٹھ۔ تیسرا step۔ group کو total کے اوپر لکھیں: بیس over ساٹھ۔ چوتھا step۔ Simplify کریں۔ بیس اور ساٹھ کا highest common factor بیس ہے۔ بیس تقسیم بیس، ایک۔ ساٹھ تقسیم بیس، تین۔ تو fraction ایک third ہے۔ ایک tempting غلط راستہ بیس over چالیس ہے، جو ایک half ہے۔ اس میں placebo group کو صرف Condition B کے اوپر رکھا گیا ہے۔ question میں all patients ہے، اس لیے نیچے کا number ساٹھ ہونا چاہیے۔ اب exam-ready answer۔ ساٹھ میں سے بیس patients کو placebo ملا۔ بیس over ساٹھ simplify ہو کر ایک third بنتا ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک common mistake boundary کو گننا ہے۔ پانچ students نے پندرہ، تیس، پچاس، پچپن اور اسّی منٹ لگائے۔ More than thirty minutes میں تیس شامل نہیں۔ صرف تین students شمار ہوتے ہیں۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Winston نے police station کے قریب ایک seat پر mobile phone چھوڑ دیا۔ اس نے record کیا کہ males اور females نے کیا کیا۔ Calculate کریں males، all participants کا کتنا fraction ہیں، lowest form میں۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ male column add کریں: تین plus آٹھ plus سات، اٹھارہ males۔ female column add کریں: سات plus آٹھ plus پندرہ، تیس females۔ All participants اٹھارہ plus تیس، یعنی اڑتالیس۔ males کو all کے اوپر لکھیں: اٹھارہ over اڑتالیس۔ highest common factor چھ ہے۔ اٹھارہ تقسیم چھ، تین۔ اڑتالیس تقسیم چھ، آٹھ۔ جواب تین eighths ہے۔ ایک عام غلط answer اٹھارہ over تیس ہے، جو تین fifths ہے۔ یہ males کا موازنہ صرف females سے کرتا ہے۔ question میں all participants ہے، اس لیے نیچے کا number اڑتالیس ہے۔ اس سے marks ضائع ہوتے ہیں۔ تو group گنیں۔ total نکالیں۔ group over total لکھیں، اور simplify کریں۔
+آپ کی امی ایک roti بناتی ہیں اور اسے four برابر ٹکڑوں میں کاٹتی ہیں۔ آپ ایک piece eat کرتے ہیں۔ آپ نے کتنی roti کھائی؟
+Four میں سے one۔ یہ fraction ہے۔ جس group کی بات ہے وہ top پر۔ total نیچے bottom پر۔
+اب ایک class۔ Ten students، ان میں two نے glasses لگائی ہیں۔ یہ two tenths ہے۔ مگر اسے چھوٹا بھی لکھ سکتے ہیں۔
+Divide کریں، top کو two سے، bottom کو two سے۔ آتا ہے one fifth۔ amount وہی ہے۔ اسے lowest form کہتے ہیں۔
+یہ لکھ لیں۔ Question کہتا ہے: as a fraction of all, in the lowest form۔ lowest form مطلب دونوں numbers مزید divide نہیں ہوتے۔
+ایک real scheme line۔ Nine out of fifteen۔ Simplified: nine divided by three اور fifteen divided by three، برابر three fifths۔
+ایک اور۔ study میں sixty patients تھے، اور twenty کو placebo ملا، یعنی نقلی گولی۔ Twenty out of sixty برابر one third۔
+Step one۔ وہ group count کریں جس کا question پوچھتا ہے۔ words بہت غور سے پڑھیں۔
+Step two۔ total ڈھونڈیں، یعنی سب کے سب۔
+Step three۔ group اوپر total نیچے لکھیں، پھر divide کرتے جائیں جب تک lowest form نہ آ جائے۔
+Exam trap! five times ہیں minutes میں: fifteen, thirty, fifty, fifty five, eighty۔ More than thirty میں thirty not شامل۔ تو count ہے three، four نہیں۔
+دوسرا trap۔ آدھے راستے میں مت رکیں، اور upside down بھی مت کریں۔ Eighteen over forty eight کو three eighths بنائیں۔
+ایک real exam question، June twenty nineteen، Paper two۔ Winston نے ایک phone seat پر رکھا اور دیکھا لوگ کیا کرتے ہیں۔ Calculate how many participants were male as a fraction of all participants, in the lowest form. Two marks۔
+males count کریں: three, eight اور seven، کل eighteen۔ پھر سب لوگ، males اور females، کل forty eight۔
+Eighteen over forty eight۔ دونوں six سے divide ہوتے ہیں۔ Answer ہے three eighths۔
+اب mark scheme دیکھیں۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+males کو females پر رکھیں تو eighteen over thirty آتا ہے۔ Question all participants کہتا ہے، تو یہ غلط ہے۔
+اب آپ کی باری! June twenty twenty-five، Paper two۔ Davina ten students کا homework time لکھتی ہے۔ Calculate how many students spent more than thirty minutes, as a fraction of all students, in the lowest form. Two marks۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ کل ten students ہیں۔ Five نے thirty minutes سے زیادہ لگائے: fifty, fifty five, eighty, fifty اور sixty۔
+تو five over ten لکھیں۔ دونوں کو five سے divide کریں، آتا ہے one half۔ Thirty خود count نہیں ہوتا، کیونکہ question more than thirty کہتا ہے۔
+یاد رکھیں۔ Group over total۔ پھر lowest form۔

@@ -1,11 +1,22 @@
-Idea۔ آپ کا brain ایک school کی طرح ہے جس میں departments ہیں، اور ہر department کا ایک کام ہے۔ cortex، wrinkled بیرونی layer ہے۔ یہ چار lobes میں بٹی ہے، یعنی بڑے حصے۔ یہ frontal، parietal، temporal اور occipital lobes ہیں۔ ہر lobe جوڑے میں ہے، brain کی ہر طرف ایک۔ ان کے نیچے، پیچھے کی طرف، cerebellum ہے۔ Frontal lobes، planning، decisions، personality اور voluntary movement سنبھالتے ہیں، یعنی وہ حرکت جو آپ اپنی مرضی سے کرتے ہیں۔ ان میں Broca's area ہے، جو speech پیدا کرتا ہے۔ Temporal lobes، hearing، language سمجھنا اور memory سنبھالتے ہیں۔ Parietal lobes، touch، pain، temperature، pressure اور spatial awareness سنبھالتے ہیں، یعنی چیزوں کی جگہ کا پتا ہونا۔ Occipital lobes، بالکل پیچھے ہیں، اور vision سنبھالتے ہیں: colour، shape اور movement۔ Cerebellum، balance، coordination اور movement کا باریک control سنبھالتا ہے، جیسے سوئی میں دھاگا ڈالنا۔ کوئی region damaged ہو تو شخص کو اس region کے function میں مسئلہ ہوتا ہے۔ اسی سے ہم پتا لگاتے ہیں کہ کون سا region damaged ہے۔ Question میں کچھ tests ہوتے ہیں جن میں شخص اچھا یا برا کرتا ہے۔ آپ نے فیصلہ کرنا ہے کہ کون سا region damaged ہے، اور اس کے function سے وضاحت کرنی ہے۔
-
-Method۔ پہلا step: وہ task ڈھونڈیں جس میں شخص برا ہے، اور وہ tasks جن میں اچھا ہے۔ دوسرا step: کمزور ability کو اس lobe یا cerebellum سے match کریں جو ذمہ دار ہے۔ تیسرا step: task کی details سے وضاحت کریں کہ وہ region کیوں damaged ہوگا۔ Traps یہ ہیں: parietal اور occipital کو آپس میں بدل دینا، region کا نام لکھنا مگر function نہ لکھنا، جن tasks میں اچھا تھا انہیں نظر انداز کرنا، اور cerebellum کو lobe کہنا۔
-
-Worked Example۔ یہ ایک real exam question ہے۔ Sandy ایک patient کا test کرتی ہے جس کے Region G میں damage ہے۔ وہ recall اور pressure میں اچھا ہے، مگر colour کا نام بتانے میں برا۔ ہم نے explain کرنا ہے کہ کون سا region damaged ہے، اور اس کے function کا حوالہ دینا ہے۔ دو marks۔ پہلا step: results کو الگ کریں۔ Colour naming برا تھا۔ Recall اور pressure ٹھیک تھے۔ دوسرا step: match کریں۔ Colour دیکھنا vision ہے، اور occipital lobes vision سنبھالتے ہیں۔ Pressure ٹھیک تھا، اس لیے parietal lobes کام کر رہے ہیں۔ Recall ٹھیک تھا، اس لیے temporal lobes کام کر رہے ہیں۔ ایک tempting غلط راستہ یہ کہنا ہے کہ parietal ہے، کیونکہ colour test میں حواس استعمال ہوتے ہیں۔ لیکن pressure test اچھا ہوا، اور touch parietal کا کام ہے۔ Colour، vision ہے، جو occipital ہے۔ Parietal کو reject کریں۔ Exam answer۔ پہلے region اور function، پھر tests سے link۔ ایک mark اس کا ہے کہ occipital lobes، vision سنبھالتے ہیں۔ ایک mark خراب colour naming کو damage سے link کرنے کا۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ سب سے common mistake lobes کو آپس میں بدلنا ہے۔ Touch اور pain، parietal ہیں۔ Vision، occipital ہے۔ انہیں ملانے سے knowledge mark ضائع ہو جاتا ہے۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Explain کریں کہ Diogo کو کیا ملنے کا امکان ہے۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ Function State کریں۔ Temporal lobes، hearing اور memory سنبھالتے ہیں۔ پھر prediction دیں۔ Damage والے participants گانا اچھی طرح سن یا یاد نہیں کر سکیں گے۔ اس لیے وہ اسے damage کے بغیر group سے برا گائیں گے۔ ایک common غلط answer صرف یہ کہتا ہے کہ damaged group برا گائے گا۔ اس میں function نہیں ہے، اس لیے knowledge mark ضائع ہو جاتا ہے۔ تو برا task ڈھونڈیں، اسے region سے match کریں، اور اس کے function سے وضاحت کریں۔
+اپنا school سوچیں۔ ایک room میں maths، ایک میں art، ایک games کے لیے۔ آپ کا brain بھی ایسا ہی ہے۔ الگ parts الگ کام کرتے ہیں۔
+Brain کے بڑے parts کو lobes کہتے ہیں۔ Lobe مطلب brain کا ایک area۔ آگے والا frontal lobe ہے، وہ plan اور choose کرنے میں help کرتا ہے۔ Top پر، پیچھے کی طرف، parietal lobe ہے۔ یہ touch اور pain محسوس کرتا ہے۔
+Side پر، کان کے پاس، temporal lobe ہے۔ یہ sounds سنتا ہے۔ Exam میں آپ لکھتے ہیں: auditory information۔ بالکل پیچھے occipital lobe ہے۔ یہ دیکھتا ہے۔ یعنی visual processing۔
+Brain کے پیچھے نیچے cerebellum ہے۔ یہ lobes میں سے نہیں۔ سوچیں bicycle بغیر گرے چلانا۔ Exam میں آپ لکھتے ہیں: balance and coordination۔
+یہ لکھ لیں۔ parietal lobe کا کام ہے interpreting body sensations، جیسے sense of touch۔ یہ spatial orientation میں بھی help کرتا ہے۔ مطلب چیزیں کہاں ہیں، یہ پتا ہونا۔
+temporal lobe is the primary target for auditory information، جیسے speech۔ Auditory مطلب سننا۔
+occipital lobes are responsible for processing visual information, and interpreting what we are seeing۔
+اور cerebellum: balance and coordination۔
+Step one۔ وہ task ڈھونڈیں جو person خراب کرتا ہے، اور جو اچھا کرتا ہے۔ خراب task ہی clue ہے۔
+Step two۔ اس task کو brain کے ایک part سے match کریں۔ Seeing، hearing، touch یا balance۔
+Step three۔ بتائیں وہ part کیا کرتا ہے۔ پھر question والے task سے link کریں، کیونکہ دوسرا mark اسی کا ہے۔
+Exam trap! parietal اور occipital کو swap مت کریں۔ Parietal touch کے لیے۔ Occipital دیکھنے کے لیے۔
+ایک اور trap۔ Naming the part اور وہیں رک جانا۔ ہمیشہ اس کا function بھی دیں۔
+ایک real exam question، June twenty twenty-five، Paper one۔ Sandy ایک patient کو test کرتی ہے جس کا Region G damaged ہے۔ Patient نے recall test اور pressure test اچھا کیا، مگر colour naming خراب۔ بتائیں کون سا region damaged ہے۔ Two marks۔
+colour کا نام بتانے کے لیے دیکھنا پڑتا ہے۔ Pressure تو touch ہے، اور وہ ٹھیک تھا۔ تو مسئلہ parietal lobe کا نہیں۔ یہ occipital lobe ہے۔
+اب mark scheme دیکھیں۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-three، Paper one۔ Diogo کی study temporal lobes پر ہے۔ اس کے participants ایک simple song سنتے ہیں، پھر گانے کی کوشش کرتے ہیں۔ بتائیں اسے کیا ملے گا۔ Two marks۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ پہلے function۔ The temporal lobe is the primary target for auditory information, such as speech۔
+پھر link کریں۔ People without damage گانا سن کر گا لیں گے۔ Damaged temporal lobes والوں کو گانے میں difficulty ہو گی۔
+یاد رکھیں۔ poor task ڈھونڈیں۔ Part کا نام، اس کا function، اور link۔

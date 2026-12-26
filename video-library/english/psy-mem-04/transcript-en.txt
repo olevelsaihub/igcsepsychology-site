@@ -1,11 +1,21 @@
-Idea. Someone tells you a phone number. You say it over and over until you write it down. In nineteen sixty-eight, Atkinson and Shiffrin explained this with the Multi-store Model of Memory. A store is a place where information is held. In this model, information moves through three stores. Information first enters the sensory register. It holds the information for a very short time, in the same form as the sense that received it, such as a sight or a sound. If you do not pay attention to it, it is lost. Paying attention moves information from the sensory register into short-term memory, or STM. STM has limited capacity, about seven items, and a short duration, about fifteen to thirty seconds. Rehearsal means repeating information. It keeps information in STM and moves it into long-term memory, or LTM. LTM has an unlimited capacity and can last a lifetime. Retrieval brings information back from LTM to STM. Now evaluate. A strength is support from case studies like HM, and the primacy effect, where early words in a list are remembered. A weakness is that it is too simple. KF's case suggests STM has separate parts, and some things are remembered without rehearsal.
-
-Method. Step one: identify which process the story shows: no attention, rehearsal, chunking or recall from LTM. Step two: state the part of the model that fits. Step three: apply it to the person, saying what they will remember or forget, and why. Learn the clues. No attention means the information is lost from the sensory register. Repeating over and over is rehearsal, which leads to LTM. Grouping items is chunking. Recalling is retrieval from LTM. The trap is saying attention moves information into LTM. It moves it into STM. Rehearsal is what moves it to LTM.
-
-Worked example. Here is a real exam question. Jack reads three names of football players at a time, and his little brother says them back out loud. They do this for the whole squad, and repeat it every day for a week. We explain what Jack is likely to find, using the model. Two marks. First the clue. His brother says the names out loud, every day, for a week. Repeating information over and over is rehearsal. Step one: state the model. In the Multi-store Model, rehearsal passes information from short-term memory into long-term memory. Step two: predict. Because of the daily rehearsal, Jack is likely to find that his brother can remember most of the squad's names, held in long-term memory. A tempting wrong route is to say he will forget quickly, because STM only lasts seconds. Reject it. The rehearsal moves the names on, out of STM. Now write it out. The model, then the prediction. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is saying attention moves information into long-term memory. Attention moves it into short-term memory. Rehearsal moves it into long-term memory.
-
-Your turn. Now you try. William talked to his friend while the teacher read out Spanish words, so he did not write them down. He did badly in the test. Explain why, using the Multi-store Model. Write your answer, then choose Continue to Answer.
-
-Answer. William was talking, so he was not paying attention. In the model, information needs attention to move from the sensory register into STM. So the words were lost, and could not be rehearsed into long-term memory. The common wrong answer says he forgot because he was talking. That does not use the model. It names no store and no process, so it loses the mark. So spot the process, state the part of the model, and apply it to the person.
+Someone tells you a phone number. You say it again and again until you can write it down. Atkinson and Shiffrin said memory has three stores. A store is a place that holds information. In the exam, you write: Multi-store Model of Memory.
+The first store takes in what you see and hear. It is the sensory register. It holds it in the same form as your sense. A picture stays as a picture. In the exam, you write: modality specific.
+Now you must look and listen. That is attention. Attention moves information into the short-term store, called S T M. STM is small. It holds about seven items, for about fifteen to thirty seconds.
+Then you repeat it. That is rehearsal. Rehearsal moves it into long-term memory, L T M, which can last a lifetime.
+Copy these. Attention is when a person notices and is interested in something. Rehearsal is when a person repeats information again and again to remember it.
+Rehearsal transfers information from the short-term memory to the long-term memory.
+One more word, chunking. It means putting things into small groups, so more fits in S T M.
+Step one. Spot the process in the story. Not listening, repeating, or grouping?
+Step two. State what the model says about that process.
+Step three. Apply it to the person. Say what they will remember or forget, and why.
+Exam trap! Attention does not put things into long-term memory. Attention goes to the short-term store. Rehearsal goes to the long-term store.
+If a question asks for a weakness, use a real case. A man known as K F showed there is more than one type of S T M. The model says there is only one.
+A real exam question, June twenty twenty-four, Paper one. Jack reads out names of football players. His brother says them back, every day for a week. Explain what Jack is likely to find. Two marks.
+Saying names again and again, every day. What is that? Rehearsal. So the names move on to the long-term store, and he will remember a lot of them.
+Now see the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty nineteen, Paper one. William was talking to his friend while the teacher read out Spanish words. Using the model, explain why he did badly in the test. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. First the model. Attention is required to move information to the short-term store.
+Then William. He did not pay attention to the words, so he could not keep them, even for a short time.
+Remember. Attention takes it to the short-term store. Rehearsal takes it to the long-term store.

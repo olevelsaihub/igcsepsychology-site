@@ -1,11 +1,18 @@
-Idea. Your teacher says your science experiment was unfair, because some groups got more time. What would you change? You would give every group the same time. That change is an improvement. In psychology, an improvement is a change to how a study is run or measured that fixes a weakness. Here are three ways to improve how a study is run. Standardise: give everyone the same task, instructions and time. Add a control group, a group that gets no treatment to compare with. Use a baseline, a score taken before the start, to measure change. Here are three ways to improve the design or the measure. Repeated measures means the same people do both conditions, so differences between people cannot spoil the result. A better measure uses more items, or more familiar ones. An independent rater is someone who scores the results without knowing the aim, which removes bias. The question says, explain one improvement. Two marks. One mark for a specific change, and one for what it fixes.
-
-Method. Step one: find the flaw in the task, the measure or the controls. Step two: suggest one specific change to this study. Step three: explain what the change fixes and why that makes the result better. The trap is changing the sample when the flaw is in the task, or the reverse. Always match the change to the flaw.
-
-Worked example. Here is a real exam question. Matthew tests a patient who has had a brain injury. We explain one improvement to his assessment. Two marks. Step one, the flaw. The patient could not name the objects. But a boat's anchor is something many people rarely see. So the patient may fail for that reason, not because of the injury. Step two, the change. Use pictures of very common objects, such as a cup, a spoon or a toothbrush. Then the reason: if the patient still cannot name them, the injury is the likely cause. A tempting wrong route is to test more patients. That is a sample change. The flaw here is in the objects, so it does not fix the flaw. The exam answer. One mark for the change and one for the reason. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is a reason like, so it is more reliable. That is a label with no explanation. Say what changes in the results.
-
-Your turn. Now you try. Lucía's partner may have anterograde amnesia, which means being unable to make new memories after an injury. Explain one improvement to the test. Write your answer, then choose Continue to Answer.
-
-Answer. The flaw is that the partner may never have seen those news events on social media. So not recalling them would not prove amnesia. One improvement is to show the events to the partner during the test, then ask for recall after a delay. Now failing to recall shows they cannot make new memories. A common wrong answer is, use more events, or test more people. It does not fix the flaw, which is whether the events were seen. It loses the marks. So find the flaw, make one specific change, and say what it fixes.
+Two children race to make roti. One gets a hot pan. The other gets a cold pan. Is that fair? No. To fix it, give both the same pan and the same time. In a study, a fix like this is called an improvement. It means changing how the study is run or measured, so that a weak part is gone.
+Some fixes change the steps. Add a control group, a group that does not get the new thing, so you can compare. A baseline is a score taken before you start.
+Some fixes change who marks it. Independent means someone outside, who does not know which group is which. So they cannot take sides. In the exam, you write: someone independent.
+Copy these. One mark for the improvement. One mark for the justification, your reason. Valid means the test really measures what it says it measures. A spelling test that only checks drawing is not valid.
+Step one. Find the weak part. Is it the task, the things used, or the lack of a comparison?
+Step two. Say one clear change to this study. Name the new thing you would use.
+Step three. Say what that change fixes, and why the result gets better. Use the words of this study, not general words.
+Exam trap! When the weak part is the task, do not just ask for more people. Fix the task itself.
+And, so it is more reliable, is only a label. Say what actually changes in the results. Reliable means you would get the same results again.
+A real exam question, June twenty twenty-four, Paper one. Matthew shows a brain-injured patient pictures of keys, a games console and a boat's anchor. The patient cannot name the objects. Explain one improvement that could have been made to Matthew's assessment. Two marks.
+Many people rarely see a boat's anchor. So use something everyone knows, like a toothbrush. Then a mistake is not just because the thing is strange.
+Now see the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-five, Paper one. Anterograde amnesia means you cannot make new memories after an injury. A psychologist asks Lucía's partner about ten news events from social media. Explain one improvement to the test. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Maybe the partner never saw the news, because they did not use social media. So give a puzzle to remember, instead of the news events.
+The puzzle's answer is surely a new memory. So this is a more valid test of whether they can form new memories.
+Remember. Change the method, not just the people. Then say what it fixes.

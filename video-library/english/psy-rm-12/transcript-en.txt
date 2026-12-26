@@ -1,11 +1,24 @@
-Idea. You score eighteen out of twenty in a quiz. Your friend scores forty out of fifty. Who did better? To compare, we change both to a percentage. Percent means out of one hundred. Eighteen out of twenty is ninety per cent. Forty out of fifty is eighty per cent. The rule is simple. Divide the part by the whole, then multiply by one hundred. The part is the group you want. The whole is the total that group belongs to. Tables often give the pieces but not the total. Then you add the cells to find the whole. The part may need adding too. Always check which cells the question means. A percentage change uses the original value as the whole. A score falls from five to three. The change is two. Two divided by five is point four. That is a forty per cent decrease. This question type says calculate the percentage.
-
-Method. Step one: find the part, adding cells if you need to. Step two: find the whole, the total the question names. Step three: divide part by whole and multiply by one hundred. Step four: round as asked and write the per cent sign. The trap is the wrong total. If the question says all participants, add every cell. Do not divide by one row or one column.
-
-Worked example. Here is a real exam question. Thomas tests whether a man's clothes affect obedience. He records how many people obeyed an instruction to stay silent. We calculate the percentage who obeyed, out of all participants. It is worth two marks. Here is Table 1 again. We want everyone who obeyed. That is the obeyed column. Twenty two in Condition A and eleven in Condition B. Step one. Find the part. Twenty two plus eleven is thirty three people obeyed. Step two. Find the whole. All participants means every cell. Twenty two plus eight plus eleven plus nineteen is sixty. That matches thirty plus thirty. Step three. Divide thirty three by sixty, then multiply by one hundred. That gives fifty five per cent. A tempting wrong route is to divide by thirty, because each condition has thirty people. But the question says all participants. Thirty three divided by thirty is a hundred and ten per cent. That is impossible. Now the exam-ready answer. Total equals twenty two plus eight plus eleven plus nineteen, which is sixty. Obeyed equals twenty two plus eleven, which is thirty three. Thirty three over sixty times one hundred is fifty five per cent. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is percentage change using the new value. The score fell from five to three. The change is two. Divide by the original, five. Dividing by three gives the wrong answer.
-
-Your turn. Now you try. Andrew showed twenty people twenty trigrams. A trigram is a meaningless group of three letters. The table shows how many trigrams they recalled. Calculate the percentage of all participants who recalled between nine and twelve. Write your answer, then choose Continue to Answer.
-
-Answer. The part is everyone who recalled nine to twelve. That is three males plus eight females, so eleven. The whole is every participant. Add all ten cells: the total is twenty. Now divide eleven by twenty, which is point five five. Multiply by one hundred. The answer is fifty five per cent. A common wrong answer counts only the females, eight, and divides by twenty. That gives forty per cent. But the question asks about all participants, so males count in the part too. Leaving them out loses the marks. So find the part. Find the whole. Divide and multiply by one hundred. Round at the end.
+You score eighteen out of twenty in a test. Your friend scores forty out of fifty. Who did better?
+To compare, we change both into a percentage. Percent means out of one hundred. You got ninety per cent. Your friend got eighty.
+The rule is easy. Take the part, divide by the whole, and times by one hundred. Part means the group you want. Whole means everyone.
+Here is a real one. Three out of four students. Three divided by four, times one hundred, is seventy five per cent.
+Copy these real scheme lines. First, a percentage decrease, which means how much it went down. A score falls from four to one.
+Divide the change by the first number. Three out of four is seventy five per cent.
+Sometimes they give you the percentage. Sixty three per cent means point six three. Then you multiply it by the total.
+And if they ask for two decimal places, that means two numbers after the point. Twenty nine out of seventy four is thirty nine point one nine per cent.
+Step one. Find the part. You may need to add two boxes in the table.
+Step two. Find the whole, the total the question names.
+Step three. Divide, times by one hundred, and write the per cent sign.
+Exam trap! Using the wrong total. Thirty three people obeyed. There were two groups of thirty. If you divide by thirty, you get a hundred and ten per cent. That is impossible.
+Second trap. For a decrease, do not divide by the new number. Divide by the one you started with, the original.
+A real exam question, June twenty twenty-five, Paper two. Thomas tests whether a man's clothes change obedience. Obedience means doing what you are told. Calculate the percentage of participants who obeyed, out of all participants. Two marks.
+Add every number for the total: twenty two, eleven, eight and nineteen make sixty. Then add the people who obeyed: thirty three.
+Thirty three out of sixty, times one hundred. Fifty five per cent.
+Now see the mark scheme.
+Take a moment... and read the mark scheme.
+So there is a mark for the total. Always write it down, even if it feels too easy.
+Your turn! June twenty twenty-two, Paper two. Andrew asks people to remember trigrams, which are groups of three letters. Calculate the percentage of all participants who recalled between nine and twelve. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The part is three males plus eight females. That makes eleven.
+The whole is every participant. Add all ten boxes and you get twenty. Eleven out of twenty, times one hundred, is fifty five per cent.
+Remember. Find the part, find the total. Divide, then times by one hundred.

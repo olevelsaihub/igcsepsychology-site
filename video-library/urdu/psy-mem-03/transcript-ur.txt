@@ -1,11 +1,23 @@
-Idea۔ سوچیں کہ آپ کسی سے ملتے ہیں، اور پانچ منٹ بعد آپ اسے بالکل بھول چکے ہیں۔ یا سوچیں کہ آپ اپنے بچپن کی تصویریں نہیں پہچان رہے۔ یہ amnesia ہے۔ Amnesia کا مطلب ہے یادداشت کا ختم ہو جانا۔ یہ brain damage، بیماری، surgery یا drugs سے ہو سکتا ہے۔ اہم idea onset ہے۔ Onset وہ لمحہ ہے جب amnesia شروع ہوتا ہے۔ یادیں اس لمحے سے پہلے کی بھی ضائع ہو سکتی ہیں، یا اس کے بعد کی۔ Retrograde amnesia کا مطلب ہے onset سے پہلے کی information یا واقعات recall نہ کر سکنا۔ Retro کا مطلب ہے پیچھے کی طرف، تو یہ ماضی میں پیچھے تک جاتا ہے۔ شخص عموماً اب بھی نئی information سیکھ سکتا ہے۔ Anterograde amnesia کا مطلب ہے onset کے بعد نئی long-term memories نہ بنا سکنا۔ شخص عموماً اب بھی پہلے کے واقعات recall کر سکتا ہے۔ ایک مشہور case HM کا ہے، جو انیس سو ترپن میں brain surgery کے بعد نئی long-term memories نہیں بنا سکتا تھا۔ Question میں ایک test بیان کیا جاتا ہے۔ آپ فیصلہ کرتے ہیں کہ وہ ماضی کے بارے میں ہے یا نئی learning کے بارے میں، amnesia کی type define کرتے ہیں، اور اس test پر result predict کرتے ہیں۔
-
-Method۔ Step ایک، فیصلہ کریں کہ test ماضی کے بارے میں ہے، یعنی onset سے پہلے، یا onset کے بعد نئی learning کے بارے میں۔ Step دو، question والی amnesia کی type define کریں۔ Step تین، test کی details استعمال کر کے result predict کریں۔ Clue یہ ہے کہ information کب سیکھی گئی۔ Onset سے پہلے کی پرانی information retrograde amnesia میں مسئلہ ہے۔ Onset کے بعد کی نئی information anterograde amnesia میں مسئلہ ہے۔ Trap یہ کہنا ہے کہ شخص سب کچھ بھول جاتا ہے۔ صرف ایک سمت ضائع ہوتی ہے۔ Retrograde مریض اب بھی سیکھ سکتا ہے۔ Anterograde مریض کو اب بھی ماضی یاد رہتا ہے۔
-
-Worked Example۔ یہ ایک real exam question ہے۔ Ivana ایک مریض کا test لیتی ہے جسے پچھلے چھ مہینوں سے retrograde amnesia ہو سکتا ہے۔ وہ مشہور لوگوں کی بیس photographs دکھاتی ہے، جو test سے پہلے پانچ سال خبروں میں رہے۔ ہم Explain کرتے ہیں کہ وہ کیا پائے گی۔ دو marks۔ پہلے clue۔ یہ چہرے test سے پہلے پانچ سال خبروں میں رہے۔ amnesia چھ مہینے پہلے شروع ہوا۔ تو زیادہ تر چہرے onset سے پہلے سیکھے گئے تھے۔ Step ایک، define کریں۔ Retrograde amnesia کا مطلب ہے amnesia شروع ہونے سے پہلے کی information اور واقعات کی یادیں کھو دینا۔ Step دو، predict کریں۔ Ivana شاید پائے گی کہ مریض ان بیس چہروں میں سے بہت سوں کو نہیں پہچانتا، خاص طور پر ان کو جو amnesia شروع ہونے سے پہلے جانے جاتے تھے۔ ایک tempting غلط راستہ یہ کہنا ہے کہ مریض نئے چہرے نہیں سیکھ سکتا۔ اسے reject کریں۔ یہ anterograde amnesia ہے۔ یہ test پرانی یادوں کے بارے میں ہے۔ اب اسے لکھیں۔ پہلے definition، پھر prediction۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی دونوں types کو الٹ دینا ہے۔ Retrograde میں ماضی کھو جاتا ہے۔ Anterograde میں نئی یادیں نہیں بن سکتیں۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Lucía کے partner کے سر پر چوٹ لگی اور تب سے وہ الجھن میں ہے۔ ایک psychologist انہیں گرنے کے بعد سے social media کے دس news events دیتا ہے، اور کہتا ہے کہ جو یاد ہو بتائیں۔ Explain کریں کہ اگر partner کو anterograde amnesia ہے تو psychologist شاید کیا پائے گا۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ Anterograde amnesia کا مطلب ہے onset کے بعد نئی long-term memories نہ بنا سکنا۔ News events سب گرنے کے بعد ہوئے۔ تو partner کو ان کے بارے میں بہت کم یا کچھ بھی یاد نہیں ہوگا۔ عام غلط جواب کہتا ہے کہ partner گرنے سے پہلے کے واقعات بھول جائے گا۔ یہ retrograde amnesia کی description ہے، اس لیے mark نہیں ملتا۔ تو فیصلہ کریں ماضی ہے یا نیا، type define کریں، اور بتائے گئے test پر result predict کریں۔
+سوچیں ایک boy bike سے گرتا ہے اور head پر bumps لگتا ہے۔ اس کے بعد کچھ memories غائب ہیں۔ کون سی؟ ایسے memory loss کو amnesia کہتے ہیں۔
+جس لمحے problem شروع ہو، اسے onset کہتے ہیں۔ ایک time line سوچیں۔ ایک طرف bump سے before سب کچھ۔ دوسری طرف after سب کچھ۔
+پرانی memories کھو دینا retrograde amnesia ہے۔ Retro مطلب backwards۔ Exam میں آپ لکھتے ہیں: difficulty recalling events prior to the onset۔ Prior مطلب پہلے۔
+اب دوسری طرف۔ Bump کے بعد boy ایک نئی teacher سے ملتا ہے۔ اگلے دن اسے کوئی idea نہیں وہ کون ہیں۔ یہ anterograde amnesia ہے۔
+Exam میں آپ لکھتے ہیں: cannot form new memories since the onset۔ Form مطلب بنانا۔
+ایک famous real case ہے، ایک man جسے H M کہتے ہیں۔ Nineteen fifty-three میں brain surgery کے بعد وہ نئی long-term memories form نہیں کر سکتا تھا۔ مگر پرانی باتیں یاد تھیں۔ تو amnesia میں سب کچھ نہیں جاتا۔
+یہ دونوں ساتھ ساتھ لکھ لیں۔ Retrograde۔ Cannot remember information and events from before the onset۔
+Anterograde۔ Cannot form new memories since the onset۔
+Step one۔ Test دیکھیں۔ یہ past کی پرانی چیزوں کا ہے، یا onset کے بعد کی نئی چیزوں کا؟
+Step two۔ Question والی amnesia کو define کریں۔
+Step three۔ Predict کریں اس خاص test میں کیا ہوگا، جیسے faces، یا news events۔
+Exam trap! انہیں swap مت کریں۔ Retrograde میں past جاتا ہے۔ Anterograde میں نئی memories نہیں بنتیں۔
+اور یہ مت لکھیں کہ person سب everything بھول جاتا ہے۔ صرف ایک side جاتی ہے۔
+ایک real exam question، June twenty twenty-three، Paper one۔ Ivana کے patient کو past six months سے retrograde amnesia ہو سکتی ہے۔ وہ five سال کے دوران کے famous لوگوں کی photographs دکھاتی ہے۔ Explain what Ivana is likely to find. Two marks۔
+پرانے faces، past سے۔ تو یہ before the onset والی memory ہے۔ پہلے define کریں۔ پھر کہیں کہ patient کو faces پہچاننے میں مشکل ہوگی۔
+اب اس test والا reason دیں۔ وہ لوگ اس problem سے پہلے news میں تھے۔ تو وہی memories lost ہونے کی امید ہے۔
+اب mark scheme دیکھیں۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-five، Paper one۔ Lucía کا partner گرا اور head پر چوٹ لگی۔ Psychologist گرنے کے بعد کی news events پوچھتا ہے۔ Explain what is likely to be found if the partner has anterograde amnesia. Two marks۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ پہلے define کریں۔ Anterograde amnesia میں person cannot form new memories since the onset۔
+پھر predict کریں۔ Partner ten news events recall کرنے میں unable ہوگا، because وہ fall کے بعد since ہوئے۔
+یاد رکھیں۔ Retrograde، before the onset۔ Anterograde، بعد میں کوئی نئی memory نہیں۔

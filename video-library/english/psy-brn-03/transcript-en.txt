@@ -1,11 +1,21 @@
-Idea. Imagine two classrooms joined by one corridor. If the corridor is blocked, a message in one room cannot reach the other. Your brain is built like this. It has two halves, and each half is called a hemisphere. The corridor between them is the corpus callosum. Some people have severe epilepsy, which means sudden attacks of abnormal brain activity. To stop the attacks, surgeons once cut the corpus callosum. These people are called split-brain patients. Their two halves could no longer pass messages. The wiring crosses over. The left hand and the left side of what you see go to the right hemisphere. The right hand and the right side of vision go to the left hemisphere. The left hemisphere handles language, so it can speak. The right hemisphere cannot. Now the study. Sperry, nineteen sixty-eight, tested eleven split-brain patients. In one task they felt an object with one hand, out of sight. In another, a picture was flashed to one side of their vision. Each time, only one hemisphere received the information. A question describes a split-brain patient doing a task. You must say what the person can say or do, using Sperry.
-
-Method. Step one: work out which hemisphere gets the information. Left hand or left vision means the right hemisphere. This comes first because everything else depends on it. Step two: recall what Sperry found for that side. Step three: say what the person can or cannot say or do, using details from the question. The trap is saying the patient cannot feel or find the object. They can find it. They just cannot name it. So write about speaking, not sensing.
-
-Worked example. Here is a real exam question. Hina is a split-brain patient. She picks a marble from a bag using her left hand, without seeing it. She is then asked to tell the audience what she picked. We must explain what she is likely to say, using Sperry. It is worth two marks. Step one. Hina used her left hand. The left hand connects to the right hemisphere. So the marble is felt by the right hemisphere only. Step two. Sperry found that patients could not name objects felt with the left hand. The right hemisphere cannot speak, and the cut corpus callosum stops the information reaching the left hemisphere, which can. A tempting wrong route is to say Hina cannot tell what is in her hand because she cannot feel it. But she did feel it and pick it. Her problem is saying the word. Now the exam-ready answer. Sperry found that split-brain patients could not name objects felt with the left hand. So Hina probably cannot say marble, though she could point to it or pick it again. That is one mark for the finding and one for the application. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to say the patient cannot find or sense the object. Sperry showed they can still pick it out. What they cannot do is say its name.
-
-Your turn. Now you try. Amy shows split-brain patients a funny video, only to the right hemisphere. Describe what she is likely to find, using Sperry. Write your answer, then choose Continue to Answer.
-
-Answer. The right hemisphere can process emotion. In Sperry's picture task, patients giggled or blushed at a shown picture. So the patients will probably laugh or smile at the dogs. But they cannot say what they saw, because the left hemisphere never received the video. A common wrong answer says the patients show no reaction because they cannot see the video. But the right hemisphere sees it fine. It just cannot speak. So that answer loses the mark. So find the side. Recall Sperry's finding. Predict what the person can say or do.
+Think of two rooms with one door between them. Lock the door, and a message in one room cannot reach the other. Your brain has two halves. Each half is a hemisphere. The bridge between them is the corpus callosum.
+Some people had very bad epilepsy, which means sudden fits. Doctors cut the bridge to help them. These are split-brain patients. In the exam, you write: severed corpus callosum. Severed means cut.
+Now the funny part. The wires cross over. Your left hand talks to the right half. Your right hand talks to the left half. And the left half does the talking. In the exam, you write: language processing.
+Copy these. Sperry, nineteen sixty-eight, studied eleven patients. In one task, they picked an object from a bag without seeing it.
+With the right hand, they could name the object correctly. With the left hand, they were unable to name it, but could still retrieve it. Retrieve means find and take out.
+The right hemisphere was better at spatial skills, which means shapes and places. It could also process emotional reactions.
+When a nude picture went to the right half, patients giggled or blushed, but could not report seeing anything.
+Step one. Which side gets the information? Left hand means right hemisphere.
+Step two. Say what Sperry found for that side. With the left hand, patients could pick the object but not name it.
+Step three. Say what the person in the question can or cannot say. Use their name and their object, because that earns the second mark.
+Exam trap! Do not say the patient cannot find the object. With the left hand, they can still pull it out. They just cannot name it.
+Another trap. Mixing up the sides. Left hand goes to the right side. Always.
+A real exam question, June twenty twenty-two, Paper one. Hina is a split brain patient. At a magic show, she uses her left hand to pick a marble from a bag. Explain what Hina is likely to say. Two marks.
+Left hand, so the marble goes to the right half. The right half cannot talk. So Hina cannot say marble.
+Now see the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-three, Paper one. Amy shows split brain patients a video of dogs doing silly things. It goes only to the right hemisphere. Describe their reaction. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. First Sperry. With a nude picture to the right side, patients giggled or blushed, but could not report seeing anything.
+Then Amy. Her patients will laugh at the silly dogs, but will not report seeing the video.
+Remember. Find the side first. Then Sperry, then the person.

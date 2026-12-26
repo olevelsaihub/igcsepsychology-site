@@ -1,58 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:22.089
-You score eighteen out of twenty in a quiz. Your friend scores forty out of fifty. Who did better? To compare, we change both to a percentage. Percent means out of one hundred. Eighteen out of twenty is ninety per cent. Forty out of fifty is eighty per cent.
+00:00:01.200 --> 00:00:08.937
+You score eighteen out of twenty in a test. Your friend scores forty out of fifty. Who did better?
 
-00:00:22.640 --> 00:00:33.849
-The rule is simple. Divide the part by the whole, then multiply by one hundred. The part is the group you want. The whole is the total that group belongs to.
+00:00:09.537 --> 00:00:20.255
+To compare, we change both into a percentage. Percent means out of one hundred. You got ninety per cent. Your friend got eighty.
 
-00:00:34.400 --> 00:00:47.385
-Tables often give the pieces but not the total. Then you add the cells to find the whole. The part may need adding too. Always check which cells the question means.
+00:00:21.205 --> 00:00:32.385
+The rule is easy. Take the part, divide by the whole, and times by one hundred. Part means the group you want. Whole means everyone.
 
-00:00:47.960 --> 00:01:05.791
-A percentage change uses the original value as the whole. A score falls from five to three. The change is two. Two divided by five is point four. That is a forty per cent decrease. This question type says calculate the percentage.
+00:00:32.985 --> 00:00:42.557
+Here is a real one. Three out of four students. Three divided by four, times one hundred, is seventy five per cent.
 
-00:01:06.920 --> 00:01:25.691
-Step one: find the part, adding cells if you need to. Step two: find the whole, the total the question names. Step three: divide part by whole and multiply by one hundred. Step four: round as asked and write the per cent sign.
+00:00:45.307 --> 00:00:54.356
+Copy these real scheme lines. First, a percentage decrease, which means how much it went down. A score falls from four to one.
 
-00:01:26.280 --> 00:01:34.675
-The trap is the wrong total. If the question says all participants, add every cell. Do not divide by one row or one column.
+00:00:54.956 --> 00:01:02.195
+Divide the change by the first number. Three out of four is seventy five per cent.
 
-00:01:35.800 --> 00:01:56.862
-Here is a real exam question. Thomas tests whether a man's clothes affect obedience. He records how many people obeyed an instruction to stay silent. We calculate the percentage who obeyed, out of all participants. It is worth two marks.
+00:01:03.145 --> 00:01:12.088
+Sometimes they give you the percentage. Sixty three per cent means point six three. Then you multiply it by the total.
 
-00:01:57.440 --> 00:02:07.733
-Here is Table 1 again. We want everyone who obeyed. That is the obeyed column. Twenty two in Condition A and eleven in Condition B.
+00:01:12.688 --> 00:01:23.680
+And if they ask for two decimal places, that means two numbers after the point. Twenty nine out of seventy four is thirty nine point one nine per cent.
 
-00:02:08.320 --> 00:02:14.248
-Step one. Find the part. Twenty two plus eleven is thirty three people obeyed.
+00:01:26.430 --> 00:01:31.930
+Step one. Find the part. You may need to add two boxes in the table.
 
-00:02:14.800 --> 00:02:26.877
-Step two. Find the whole. All participants means every cell. Twenty two plus eight plus eleven plus nineteen is sixty. That matches thirty plus thirty.
+00:01:32.530 --> 00:01:37.690
+Step two. Find the whole, the total the question names.
 
-00:02:27.440 --> 00:02:35.066
-Step three. Divide thirty three by sixty, then multiply by one hundred. That gives fifty five per cent.
+00:01:38.290 --> 00:01:45.030
+Step three. Divide, times by one hundred, and write the per cent sign.
 
-00:02:35.640 --> 00:02:49.417
-A tempting wrong route is to divide by thirty, because each condition has thirty people. But the question says all participants. Thirty three divided by thirty is a hundred and ten per cent. That is impossible.
+00:01:47.780 --> 00:02:01.966
+Exam trap! Using the wrong total. Thirty three people obeyed. There were two groups of thirty. If you divide by thirty, you get a hundred and ten per cent. That is impossible.
 
-00:02:50.000 --> 00:03:06.945
-Now the exam-ready answer. Total equals twenty two plus eight plus eleven plus nineteen, which is sixty. Obeyed equals twenty two plus eleven, which is thirty three. Thirty three over sixty times one hundred is fifty five per cent. This explanation is by olevels dot com, not an official mark scheme.
+00:02:02.566 --> 00:02:11.811
+Second trap. For a decrease, do not divide by the new number. Divide by the one you started with, the original.
 
-00:03:08.080 --> 00:03:23.986
-A common mistake is percentage change using the new value. The score fell from five to three. The change is two. Divide by the original, five. Dividing by three gives the wrong answer.
+00:02:14.561 --> 00:02:35.666
+A real exam question, June twenty twenty-five, Paper two. Thomas tests whether a man's clothes change obedience. Obedience means doing what you are told. Calculate the percentage of participants who obeyed, out of all participants. Two marks.
 
-00:03:25.120 --> 00:03:48.151
-Now you try. Andrew showed twenty people twenty trigrams. A trigram is a meaningless group of three letters. The table shows how many trigrams they recalled. Calculate the percentage of all participants who recalled between nine and twelve. Write your answer, then choose Continue to Answer.
+00:02:36.266 --> 00:02:47.075
+Add every number for the total: twenty two, eleven, eight and nineteen make sixty. Then add the people who obeyed: thirty three.
 
-00:03:49.280 --> 00:04:02.288
-The part is everyone who recalled nine to twelve. That is three males plus eight females, so eleven. The whole is every participant. Add all ten cells: the total is twenty.
+00:02:47.675 --> 00:02:53.003
+Thirty three out of sixty, times one hundred. Fifty five per cent.
 
-00:04:02.840 --> 00:04:11.107
-Now divide eleven by twenty, which is point five five. Multiply by one hundred. The answer is fifty five per cent.
+00:02:53.953 --> 00:02:55.567
+Now see the mark scheme.
 
-00:04:11.680 --> 00:04:27.019
-A common wrong answer counts only the females, eight, and divides by twenty. That gives forty per cent. But the question asks about all participants, so males count in the part too. Leaving them out loses the marks.
+00:02:56.167 --> 00:03:00.040
+Take a moment... and read the mark scheme.
 
-00:04:27.600 --> 00:04:35.572
-So find the part. Find the whole. Divide and multiply by one hundred. Round at the end.
+00:03:08.640 --> 00:03:14.767
+So there is a mark for the total. Always write it down, even if it feels too easy.
+
+00:03:17.517 --> 00:03:35.782
+Your turn! June twenty twenty-two, Paper two. Andrew asks people to remember trigrams, which are groups of three letters. Calculate the percentage of all participants who recalled between nine and twelve. Two marks.
+
+00:03:36.382 --> 00:03:41.430
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:47.180 --> 00:03:52.709
+Answer. The part is three males plus eight females. That makes eleven.
+
+00:03:53.309 --> 00:04:04.252
+The whole is every participant. Add all ten boxes and you get twenty. Eleven out of twenty, times one hundred, is fifty five per cent.
+
+00:04:04.852 --> 00:04:12.205
+Remember. Find the part, find the total. Divide, then times by one hundred.

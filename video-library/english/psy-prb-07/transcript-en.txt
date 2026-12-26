@@ -1,11 +1,22 @@
-Idea. Doctors can treat some problems with medicine. A drug treatment is a medicine that changes how the brain or body works. Both depression and addiction can be treated with drugs, but the drugs are different. For depression, doctors use SSRIs, such as fluoxetine. Brain cells pass messages using chemicals called neurotransmitters. Serotonin is one. It crosses the synapse, the gap between neurons. Normally the sending neuron takes it back, which is called reuptake. SSRIs block reuptake, so more serotonin stays in the synapse to stimulate the next neuron. For addiction there are different drugs. Methadone replaces heroin, to reduce withdrawal. Disulfiram makes a person sick if they drink alcohol. Nicotine replacement reduces cravings when stopping smoking. Strengths: drug trials give research support, tablets are easy to take, and they can ease symptoms quickly enough for other therapy to start. Weaknesses: side effects, relapse if the person stops taking them, they treat symptoms but not the cause, and methadone can itself be addictive. A question gives a person, and asks how drugs could help, or for strengths and weaknesses. Choose a drug that fits, say how it works, and link it to them.
-
-Method. Step one: check if it is depression or addiction, and choose a fitting drug. Step two: state how the drug works, its effect on the brain or body. Step three: link the change to the person's symptoms or situation. The traps are saying SSRIs add serotonin, when they block its reuptake. Using a depression drug for an addiction question. And giving side effects with no example, or two weaknesses that are the same point.
-
-Worked example. Here is a real exam question. Claire takes a drug recreationally, and now has an addiction. We explain two weaknesses of using drugs to treat her. Four marks. Weakness one: relapse. Claire might stop taking the medication. Then her cravings return, and she could start using again. So the treatment only works if she keeps taking it every day. Weakness two: some addiction drugs, like methadone, are addictive themselves. Claire could become dependent on the treatment drug instead. That brings new health risks, and her addiction is not really solved. A tempting wrong route is to say drugs have side effects, and stop. That is vague. It has no example, and no link to Claire. Reject it. The exam answer. One mark for each weakness and one for each link to Claire. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. The most common mistake is saying SSRIs add serotonin. They do not add any. They block reuptake, so the serotonin already there stays in the synapse longer.
-
-Your turn. Now you try. Explain one way drugs could be used to help Shaun. Write your answer, then choose Continue to Answer.
-
-Answer. Shaun has depression, so choose an antidepressant, an SSRI. It blocks the reuptake of serotonin, so more serotonin stays in the synapse and stimulates the next neuron. That could lift his mood and ease his tiredness. Then he may find it easier to get up and go to work. A common wrong answer says Shaun could take a drug to make him feel better. It names no drug and gives no action. It loses both marks. So check the problem, say how the drug works, and link it to the person.
+When you have a fever, a doctor may give you medicine. Medicine can also help with some problems of the mind, like depression and addiction. Depression is a very low mood that does not go away. Addiction is when a person cannot stop.
+Brain cells pass messages with chemicals. One is serotonin. It crosses a tiny gap called the synapse. Then the first cell takes it back. That is called reuptake.
+An antidepressant called an S S R I stops the taking back. So more serotonin stays in the gap. It usually takes a few weeks to work, and it can have side effects, like feeling sick. In the exam, you write: prevent reuptake of the serotonin.
+For depression, copy this. Antidepressants, such as an S S R I, can be used to increase serotonin at the synapse.
+For addiction to alcohol, there is disulfiram, also called Antabuse. It makes a person sick if they drink alcohol.
+There are others too. Methadone takes the place of heroin, and nicotine replacement helps a person stop smoking.
+Step one. Depression or addiction? Choose a drug that fits.
+Step two. Say how the drug works in the brain or body.
+Step three. Link it to the person's symptoms or life.
+Exam trap! Do not say an S S R I puts new serotonin in. It stops reuptake, so what is there stays longer.
+Another trap. Writing only side effects. Give the effect, and link it to the person. And never give a depression drug for an addiction question.
+A real exam question, June twenty twenty-two, Paper one. Claire takes a drug every day and has been diagnosed with addiction. Explain two weaknesses of using drugs as a treatment for Claire's addiction. Four marks.
+Weakness one, she may stop taking the medicine, and start again. Weakness two, a treatment drug can be addictive too.
+Now weakness one in the mark scheme. Relapse means going back to the drug.
+Take a moment... and read the mark scheme.
+And weakness two.
+Read it. See how each point says which means, or so, and uses Claire's name.
+Your turn! June twenty nineteen, Paper one. Shaun has depression. He struggles to get out of bed to go to work, and feels tired. Explain one way that drugs could be used to help Shaun. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. First the drug and how it works. Antidepressants, such as an S S R I, can work to increase serotonin in the brain.
+Then Shaun. This may improve his motivation and mood, so he can get out of bed more easily and go to work.
+Remember. Name the drug, say what it does, then link it. And choose the right drug for the problem.

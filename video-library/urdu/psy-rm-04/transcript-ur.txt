@@ -1,11 +1,26 @@
-Idea۔ فرض کریں آپ کا کوئی classmate آپ کے private test results آپ سے پوچھے بغیر پورے school کو بتا دے۔ آپ کو بُرا لگے گا۔ Psychologists کو اس سے بچنا چاہیے۔ Ethics وہ اصول ہیں جو research میں حصہ لینے والے لوگوں کی حفاظت کرتے ہیں۔ Informed consent کا مطلب ہے کہ لوگ یہ بتائے جانے کے بعد شرکت پر راضی ہوں کہ study میں کیا ہوگا۔ سولہ سال سے کم بچوں کے لیے والدین کی رضامندی چاہیے۔ Deception کا مطلب participants کو گمراہ کرنا ہے۔ اس سے بچنا چاہیے، اور اگر ضروری ہو تو researcher کو debrief کرنا ہوگا۔ Debrief آخر میں اصل aim کی وضاحت ہے، اور یہ check کرنا کہ شخص ٹھیک ہے۔ Confidentiality کا مطلب ذاتی تفصیلات کو private رکھنا ہے، مثلاً اصل ناموں کی جگہ numbers یا جھوٹے نام۔ Right to withdraw کا مطلب ہے کہ لوگ کسی بھی وقت چھوڑ سکتے ہیں اور اپنا data ہٹانے کو کہہ سکتے ہیں۔ Protection کا مطلب ہے کہ لوگ اسی حالت میں جائیں جس میں آئے تھے، بغیر کسی جسمانی یا نفسیاتی نقصان کے۔ اس قسم کا سوال کسی study کا نام لیتا ہے اور آپ سے ایسے طریقے دینے یا describe کرنے کو کہتا ہے جن سے researcher ethical ہو سکتا ہے۔ ہر طریقہ اس study میں کوئی حقیقی عمل ہونا چاہیے۔
-
-Method۔ پہلا step، وہ ethical issue بتائیں جس کے بارے میں سوال ہے۔ دوسرا step، بتائیں کہ researcher اس study میں اصل میں کیا کرے گا۔ Marks حقیقی اعمال پر ملتے ہیں، صرف issue کا نام لینے پر نہیں۔ تیسرا step، اگر سوال کہتا ہے دو طریقے دیں، تو انہیں صاف طور پر مختلف رکھیں۔ ایک ہی point کے دو version پر صرف ایک mark ملتا ہے۔ trap یہ ہے کہ confidentiality اور نقصان سے protection کو گڈمڈ کر دیں۔
-
-Worked Example۔ یہ ایک اصل exam question ہے۔ Matthew depression کے چھ patients کا interview drug treatment سے پہلے اور بعد میں کرتا ہے۔ ہمیں دو طریقے دینے ہیں جن سے وہ patients کی تفصیلات confidential رکھ سکتا ہے۔ یہ دو marks کا ہے، ہر مختلف طریقے پر ایک۔ پہلا step۔ Confidentiality کا مطلب ذاتی تفصیلات private رکھنا ہے۔ تو پوچھیں: patients کی شناخت کیسے ہو سکتی ہے، اور ہم اسے کیسے روک سکتے ہیں؟ نام ایک طریقہ ہیں۔ پہلا طریقہ۔ Matthew اپنے notes اور results میں ہر patient کے نام کی جگہ ایک number استعمال کر سکتا ہے۔ تب پڑھنے والا کوئی بھی نہیں جان سکتا کہ کس نے کیا کہا۔ دوسرا طریقہ مختلف ہے۔ Matthew interview کے records محفوظ طریقے سے رکھ سکتا ہے، جیسے تالا لگی الماری یا password والی file، تاکہ صرف وہ پڑھ سکے۔ یہ اس بارے میں ہے کہ رسائی کس کی ہے، ناموں کے بارے میں نہیں۔ ایک پرکشش مگر غلط راستہ یہ لکھنا ہے کہ نام استعمال نہ کریں، اور پھر جھوٹا نام استعمال کرنا۔ یہ ایک ہی idea ہیں، اس لیے صرف ایک mark ملتا ہے۔ اب exam کے لیے تیار answer۔ ایک: Matthew اپنے results میں نام کی جگہ ہر patient کو ایک number دے سکتا ہے۔ دو: Matthew interview کے records تالا لگی الماری میں رکھ سکتا ہے تاکہ صرف وہ انہیں دیکھ سکے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی کسی issue کا نام لینا ہے اور یہ نہ بتانا کہ اسے کیسے سنبھالیں۔ دوسری غلطی confidentiality کو نقصان سے protection کے ساتھ گڈمڈ کرنا ہے۔ Confidentiality privacy کے بارے میں ہے۔
-
-Your Turn۔ اب آپ کوشش کریں۔ James brain-damaged patient کو word recall پر test کرتا ہے، اور اپنی investigation publish کرے گا۔ Describe کریں کہ وہ patient کی confidentiality کیسے برقرار رکھ سکتا ہے۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ Confidentiality کا مطلب patient کی شناخت private رکھنا ہے۔ Published report میں James patient کے نام کی جگہ number یا جھوٹا نام لگا سکتا ہے۔ اسے وہ تفصیلات بھی چھوڑ دینی چاہییں جو patient کی شناخت کر سکیں، جیسے پتا یا کام کی جگہ۔ ایک عام غلط جواب کہتا ہے کہ James کو patient سے consent لینا چاہیے۔ یہ informed consent ہے، ایک مختلف issue۔ اس سے شناخت private نہیں رہتی، اس لیے mark ضائع ہو جاتا ہے۔ تو issue کا نام لیں۔ بتائیں کہ researcher اس study میں کیا کرتا ہے۔ دو طریقوں کے لیے انہیں مختلف رکھیں۔
+ایک classmate school project کے لیے آپ کی diary مانگتا ہے۔ آپ پہلے کیا چاہیں گے؟ آپ جاننا چاہیں گے کیوں، اور no کہنے کا حق۔
+Researchers لوگوں کو study کرتے ہیں، تو ان کے ساتھ fair رہنا ضروری ہے۔ ان rules کو ethical issues کہتے ہیں۔
+پہلا، informed consent۔ مطلب لوگ study کے بارے میں سن کر، حصہ لینے پر راضی ہوں۔ Children کے لیے parents کی اجازت چاہیے۔
+دوسرا، right to withdraw۔ participant مطلب study میں شامل بندہ۔ وہ جب چاہے رک سکتا ہے۔ تیسرا، confidentiality، مطلب private details private رہیں۔
+آخری، protection۔ study سے کسی کو hurt یا upset نہیں ہونا چاہیے۔
+ایک اور لفظ۔ اگر researcher اصل aim چھپائے تو؟ وہ deception ہے، یعنی لوگوں کو mislead کرنا۔ بعد میں researcher انہیں debrief کرتا ہے۔ Debrief مطلب real aim بتانا، اور check کرنا کہ وہ ٹھیک ہیں۔
+یہ definition لکھ لیں۔ A right to withdraw is when a participant can stop taking part in a research investigation۔
+اور: confidentiality makes sure the participant cannot be identified۔
+researcher ایک pseudonym دے سکتا ہے، to protect their identity۔ pseudonym مطلب نقلی نام۔
+patients کے بارے میں two اور real points۔ Real names of the patients would not be included in the research۔ service کی location could be kept out of the public domain۔ Public domain مطلب جہاں سب دیکھ سکیں۔
+اور ایک tick box والا question۔ researcher لوگوں کو true aims بتاتا ہے، ان کے فیصلے سے پہلے۔ Answer ہے informed consent۔
+Step one۔ وہ ethical issue name کریں جس کے بارے میں question ہے۔
+Step two۔ بتائیں کہ یہ researcher ان لوگوں کے ساتھ اصل میں کیا کرے گا۔ mark اسی پر ملتا ہے۔
+Step three۔ اگر give two ways کہے، تو دونوں واقعی different ہوں۔
+Exam trap! names نہ لکھنا، اور false names، ایک ہی idea دو بار ہے۔ دونوں کہنے پر صرف one mark۔
+دوسرا trap۔ consent لینے سے کسی کی identity secret نہیں رہتی۔ وہ confidentiality ہے۔
+ایک real exam question، June twenty twenty-three، Paper two۔ Gary six سال کے boys اور girls کو study کرتا ہے۔ Give two ways that Gary could ensure his experiment is ethical. Two marks۔
+Six year olds بچے ہیں۔ تو first، ان کے parents سے consent لیں۔ second، pseudonyms use کریں، تاکہ پتا نہ چلے کون کون ہے۔
+اب mark scheme دیکھیں۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+دیکھیں ہر point میں Gary کی study ہے، parents یا children۔ صرف لفظ consent مت لکھیں۔
+اب آپ کی باری! November twenty twenty-one، Paper two۔ James ایک patient کی memory test کرتا ہے جسے brain damage ہے۔ Publish مطلب report share کرنا۔ Describe how James can maintain the confidentiality of the patient. Two marks۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ پہلے مطلب بتائیں۔ Confidentiality makes sure the participant cannot be identified۔
+پھر James پر لگائیں۔ James could give the patient a pseudonym to protect their identity in his investigation۔
+یاد رکھیں۔ issue کا name لیں۔ پھر بتائیں researcher اس study میں کیا کرتا ہے۔

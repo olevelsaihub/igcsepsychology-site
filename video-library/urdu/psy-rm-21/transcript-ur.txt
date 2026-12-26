@@ -1,11 +1,20 @@
-Idea۔ آپ کی دوست کہتی ہے کہ اس کی نئی revision app شاندار ہے، کیونکہ اس نے اسے ایک شام آزمایا۔ کیا آپ اس کی بات مانیں گے؟ آپ پوچھیں گے کہ کس نے آزمایا، اور test کیسے ہوا۔ study کو judge کرنا بھی ایسا ہی ہے۔ Study ایک planned test ہے جو psychologist کسی سوال کے جواب کے لیے چلاتا ہے۔ تین الفاظ judge کرنے میں مدد دیتے ہیں۔ Reliability کا مطلب ہے کہ study دہرانے پر وہی results ملیں۔ Validity کا مطلب ہے کہ study واقعی وہی ناپتی ہے جو وہ کہتی ہے۔ Generalisability کا مطلب ہے کہ findings دوسرے لوگوں پر بھی لاگو ہو سکتی ہیں، صرف study والوں پر نہیں۔ Strength results کو زیادہ قابل اعتماد بناتی ہے۔ Baseline وہ measure ہے جو کچھ بدلنے سے پہلے لیا جائے، تاکہ change نظر آئے۔ Control group وہ group ہے جسے کوئی treatment نہیں ملتی، موازنے کے لیے۔ Real-life setting بھی مدد کرتی ہے۔ Weakness results کو کم قابل اعتماد بناتی ہے۔ Small sample، یعنی صرف چند لوگ، ایک weakness ہے۔ Extraneous variable دوسری ہے۔ یہ وہ چیز ہے جسے بدلنے کا منصوبہ نہیں تھا، مگر وہ پھر بھی results پر اثر ڈال سکتی ہے۔ question ایک study کی ایک strength اور ایک weakness مانگتا ہے۔
-
-Method۔ پہلا step: اس study کی کوئی detail ڈھونڈیں، جیسے who، where، کون سا task یا measurement کیسے ہوئی۔ دوسرا step: بتائیں کہ یہ strength ہے یا weakness۔ تیسرا step: topic سے جوڑ کر explain کریں کہ reliability، validity یا generalisability پر کیا اثر پڑتا ہے۔ trap عمومی بات ہے، جیسے sample چھوٹا تھا، بغیر study کی detail کے۔ اس سے بہت کم ملتا ہے۔
-
-Worked Example۔ یہ ایک real exam question ہے۔ Beth اپنی آٹھ ماہ کی بیٹی کو گھر پر test کر رہی ہے۔ ہم اس کی investigation کی ایک strength اور ایک weakness explain کرتے ہیں۔ چار marks۔ Strength۔ detail یہ ہے کہ Beth نے بچی کو گھر پر، اپنے living room میں test کیا۔ جانی پہچانی جگہ پر بچی relaxed ہوتی ہے، اس لیے وہ فطری طور پر برتاؤ کرتی ہے۔ پھر result دکھاتا ہے کہ وہ واقعی کیا کر سکتی ہے، اس لیے یہ زیادہ valid ہے۔ Weakness۔ detail یہ ہے کہ Beth نے صرف ایک بچی کو test کیا، اپنی بیٹی کو۔ دوسرے آٹھ ماہ کے بچے مختلف برتاؤ کر سکتے ہیں۔ تو ہم نہیں کہہ سکتے کہ result تمام بچوں پر لاگو ہوتا ہے۔ یہ poor generalisability ہے۔ ایک tempting غلط راستہ صرف یہ لکھ کر رک جانا ہے: sample چھوٹا تھا۔ یہ کسی بھی study کے بارے میں ہو سکتا ہے۔ ایک بچی، اس کی اپنی بیٹی، کا نام لیں۔ Exam answer یہ ہے۔ ہر point کا ایک mark اور ہر reason کا ایک۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک common mistake ایسی reason ہے جو صرف more valid یا less reliable کہے۔ یہ label ہے، reason نہیں۔ بتائیں کہ study میں اصل میں کیا ہوتا ہے۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Ishfaq ایک patient کو study کرتا ہے جس کے corpus callosum کو damage ہے، یعنی nerve fibres کی وہ پٹی جو brain کے دونوں حصوں کو جوڑتی ہے۔ ایک strength اور ایک weakness explain کریں۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ Strength۔ Ishfaq نے interviews اور laboratory tests دونوں استعمال کیے۔ Open questions patient کے اپنے الفاظ میں تفصیلی جواب دیتے ہیں، اور tests scores دیتے ہیں۔ دو sources سے مکمل تصویر ملتی ہے، اس لیے findings زیادہ valid ہیں۔ Weakness۔ اس نے صرف ایک patient کو study کیا، اس لیے findings شاید اسی damage والے دوسرے لوگوں پر لاگو نہ ہوں۔ ایک عام غلط answer یہ ہے: صرف ایک patient، اس لیے reliable نہیں۔ اس میں دو الفاظ گڈمڈ ہو گئے ہیں۔ ایک patient، دوسرے لوگوں پر generalise کرنے کا مسئلہ ہے۔ Reliability یہ ہے کہ study دہرانے پر وہی result ملے۔ تو detail ڈھونڈیں، اسے label کریں، اور result پر اثر explain کریں۔
+آپ کی cousin کہتی ہے ایک نئی phone game سے sums میں speed بڑھتی ہے، کیونکہ اس نے ایک شام کھیلی۔ کیا آپ believe کریں گے؟ آپ پوچھیں گے: کس نے try کیا، اور test کیسے ہوا۔ Study کو judge کرنا بھی ایسا ہی ہے۔ Study مطلب ایک planned test، جو psychologist کسی سوال کا جواب ڈھونڈنے کے لیے کرتا ہے۔
+Three words مدد کرتے ہیں۔ Reliability مطلب دوبارہ کریں تو same results۔ Validity مطلب وہی measure ہو جو کہا گیا۔ Generalisability مطلب other لوگوں پر بھی apply ہو۔
+strength سے results پر بھروسہ بڑھتا ہے۔ weakness سے کم ہوتا ہے۔ جیسے fair cricket match، دونوں teams کے لیے same ball اور same pitch، اور دوسرا match جس میں ایک side کے لیے pitch wet ہو۔
+یہ لکھ لیں۔ standardised procedure مطلب سب کے لیے same steps۔ baseline measure وہ score جو کچھ بدلنے سے پہلے لیا جائے۔ Ecological validity مطلب behaviour real life جیسا ہو۔
+Step one۔ اس study کی ایک اصل detail چنیں: کون، کہاں، کون سا task، یا کیسے measure کیا۔
+Step two۔ بتائیں یہ strength ہے یا weakness۔ اپنے sentence کے شروع میں صاف لکھیں۔
+Step three۔ بتائیں اس سے reliability، validity یا generalisability پر کیا اثر پڑتا ہے۔ because سے جوڑیں۔
+Exam trap! Sample was small۔ یہ تو کسی بھی study پر لگ سکتا ہے۔ اس study کی اصل detail لکھیں۔
+ایک اور trap: words mix کرنا۔ صرف one بندہ generalisability کا مسئلہ ہے، reliability کا نہیں۔
+ایک real exam question، November twenty twenty-one، Paper one۔ Beth اپنی eight-month-old بیٹی کو living room میں study کرتی ہے۔ وہ ball کو cushion کے پیچھے چھپاتی ہے، اور baby اسے لینے reach کرتی ہے۔ Explain one strength and one weakness of Beth's investigation. Four marks۔
+Strength: baby home پر ہے، تو عام طرح behave کرتی ہے۔ Weakness: صرف one child، تو دوسرے babies الگ ہو سکتے ہیں۔
+اب strength کی mark scheme دیکھیں۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اور یہ رہی weakness۔
+یہ بھی پڑھیں۔ پہلے point، پھر reason۔
+اب آپ کی باری! November twenty twenty، Paper one۔ Ishfaq ایک patient کو study کرتا ہے جس کا corpus callosum damaged ہے، جو brain کے دو halves کو جوڑتا ہے۔ وہ interview اور laboratory tests use کرتا ہے۔ Explain one strength and one weakness. Four marks۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ Strength۔ اس نے both qualitative data، مطلب words، اور quantitative data، مطلب numbers، لیا۔ تو findings reliability کے لیے tested ہو سکتی ہیں، ایک کو دوسرے سے check کر کے۔
+Weakness۔ صرف one patient study ہوا، تو generalisability کی کمی ہے۔ اس کے problems unique ہو سکتے ہیں، مطلب صرف اسی کے۔
+یاد رکھیں۔ Study سے ایک detail۔ پھر reason: reliability، validity یا generalisability۔

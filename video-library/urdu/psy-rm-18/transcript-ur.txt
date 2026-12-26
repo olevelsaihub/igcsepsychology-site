@@ -1,11 +1,23 @@
-Idea۔ دو football teams اوسطاً ایک game میں تین goals کرتی ہیں۔ Team A کے scores دو، تین، تین اور چار ہیں۔ Team B کے صفر، ایک، پانچ اور چھ۔ average ایک جیسا ہے، مگر Team B زیادہ پھیلی ہوئی ہے۔ data کتنا پھیلا ہوا ہے، اسے dispersion کہتے ہیں۔ Range اسے ناپنے کا ایک طریقہ ہے۔ Range، سب سے بڑی value minus سب سے چھوٹی value ہے۔ Team A: چار minus دو، دو۔ Team B: چھ minus صفر، چھ۔ Range ایک number ہے، دو نہیں۔ صرف وہی data set لیں جس کا question میں نام ہے۔ یہ ایک column یا ایک group ہو سکتا ہے۔ Quiz A کے scores چار، نو اور چھ ہیں: range پانچ۔ Quiz B کے scores بیس، بائیس اور تیس ہیں: range دس۔ question میں Quiz B ہو تو answer دس ہے۔ ایک extreme value range کو بڑا کر سکتی ہے۔ اس question type میں کہا جاتا ہے: calculate the range for one set of data۔ یہ set table کا ایک column ہو سکتا ہے، یا study میں شامل لوگوں کی ages۔
-
-Method۔ پہلا step: بتائے گئے data set کی سب سے بڑی value ڈھونڈیں۔ دوسرا step: اسی set کی سب سے چھوٹی value ڈھونڈیں۔ تیسرا step: بڑی میں سے چھوٹی subtract کریں۔ data میں units ہوں تو لکھیں، جیسے marks یا years۔ trap list کی پہلی اور آخری values لینا ہے۔ وہ ہمیشہ سب سے بڑی اور سب سے چھوٹی نہیں ہوتیں۔ پورے set میں سب سے بڑی اور سب سے چھوٹی ڈھونڈیں۔
-
-Worked Example۔ یہ ایک real exam question ہے۔ Davina homework time اور test scores study کرتی ہے۔ ہم end of topic test scores کا range calculate کرتے ہیں۔ اس کا ایک mark ہے۔ پہلا step۔ سب سے بڑا test score ڈھونڈیں۔ تمام دس scores دیکھیں تو سب سے بڑا تیس ہے، participant G کا۔ دوسرا step۔ سب سے چھوٹا test score ڈھونڈیں۔ سب سے چھوٹا نو ہے، participant F کا۔ تیسرا step۔ Subtract کریں۔ تیس minus نو، اکیس۔ Range اکیس marks ہے۔ ایک tempting غلط راستہ homework time کا column لینا ہے۔ اس کی سب سے بڑی value اسّی اور سب سے چھوٹی پندرہ ہے، تو پینسٹھ۔ مگر question test scores کا پوچھتا ہے، اس لیے وہ column غلط ہے۔ اب exam-ready answer۔ سب سے بڑا test score تیس ہے اور سب سے چھوٹا نو۔ تیس minus نو برابر اکیس۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک common mistake range کو دو numbers میں لکھنا ہے، جیسے نو to تیس۔ Range ایک number ہے۔ Subtract کریں، اور اکیس بتائیں۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Savannah لوگوں سے music اور happiness کے بارے میں پوچھتی ہے۔ اس کے participants کی عمریں اٹھارہ اور پینسٹھ کے درمیان تھیں۔ Calculate کریں all participants کی age کا range۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ All participants کا مطلب پورا sample ہے، عمر اٹھارہ سے پینسٹھ۔ سب سے چھوٹا اٹھارہ کا ہے، اور سب سے بڑا پینسٹھ کا۔ پینسٹھ minus اٹھارہ، سینتالیس years۔ ایک عام غلط answer سات ہے، پچیس minus اٹھارہ سے۔ یہ sample کے صرف سب سے کم عمر تیسرے حصے کو لیتا ہے۔ question all participants کا ہے، اس لیے سب سے بڑی عمر، پینسٹھ، استعمال ہونی چاہیے۔ تو بتائے گئے set کی سب سے بڑی اور سب سے چھوٹی value ڈھونڈیں۔ پھر subtract کریں۔ check کریں کہ answer ایک number ہے، اور units لکھیں۔
+اپنی گلی کی football teams سوچیں۔ Team A کے goals ہیں two, three, three, four۔ Team B کے nought, one, five, six۔ دونوں کی average three goals ہے۔ تو فرق کیا ہے؟
+Team B زیادہ spread out ہے۔ range بتاتی ہے کہ numbers کتنے spread ہیں۔ سب سے بڑے number سے سب سے چھوٹا minus کریں۔ Highest minus lowest۔
+اپنی class سوچیں۔ سب سے چھوٹا اور سب سے بڑا بچہ۔ ان کی ages کا gap ہی range ہے۔ یہ one number ہے۔ two numbers نہیں۔
+یہ لکھ لیں۔ Command word ہے Calculate۔ لفظ range مطلب ایک subtraction۔ Highest value سے lowest value نکالیں۔
+Mark scheme اسے یوں دکھاتی ہے۔ پہلے Calculation، پھر minus۔ Thirty eight minus sixteen۔ Answer ہے twenty two، اور mark مل جاتا ہے۔
+ایک اور real paper سے۔ Nineteen minus thirteen۔ Range ہے six۔
+بڑے numbers والے two اور۔ Nine hundred and thirty one minus two hundred and seventy one برابر six hundred and sixty۔ Numbers بڑے، step وہی easy۔
+اور thirty two minus twenty four برابر eight۔ بڑا number ہمیشہ پہلے، تاکہ answer zero سے نیچے نہ جائے۔
+Step one۔ صحیح numbers کا set ڈھونڈیں۔ Question خود بتاتا ہے، جیسے table کا ایک column، یا ایک group۔
+Step two۔ ہر number دیکھیں۔ Highest اور lowest پر circle کریں۔
+Step three۔ Highest سے lowest minus کریں، اور ایک number لکھیں۔
+Exam trap! صرف first اور last number مت لیں۔ دیکھیں five, nine, two, seven۔ Highest ہے nine، lowest ہے two۔ تو range ہوئی seven۔
+ایک اور trap۔ nine to thirty لکھنا۔ یہ صرف دونوں ends ہیں۔ Subtract کریں، اور ایک number دیں۔
+ایک real exam question، June twenty twenty-five، Paper two۔ Davina، homework time اور test scores compare کرتی ہے۔ Calculate the range for the end of topic test scores. One mark۔
+Test scores لیں، minutes نہیں۔ Highest score ہے thirty۔ Lowest score ہے nine۔ Thirty minus nine برابر twenty one۔
+اب mark scheme دیکھیں۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+Minutes والا column لیتے تو eighty minus fifteen آتا۔ یہ غلط set ہے، تو کوئی mark نہیں۔
+اب آپ کی باری! June twenty twenty-four، Paper two۔ Savannah کی study music اور happiness پر ہے۔ Calculate the range for the age of all participants. Participants مطلب study کے لوگ۔ One mark۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ All participants مطلب سب لوگ۔ Oldest ہے sixty five اور youngest ہے eighteen۔ Sixty five minus eighteen برابر forty seven۔
+Twenty five use مت کریں۔ وہ group کا صرف ایک حصہ ہے۔
+یاد رکھیں۔ Range مطلب highest minus lowest۔ Right set use کریں، اور ایک number دیں۔

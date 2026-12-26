@@ -1,11 +1,23 @@
-Idea. Imagine meeting someone, and five minutes later you have completely forgotten them. Or imagine not recognising your own childhood photos. This is amnesia. Amnesia means memory loss. It can be caused by brain damage, illness, surgery or drugs. The key idea is onset. Onset is the moment the amnesia begins. Memories can be lost from before that moment, or from after it. Retrograde amnesia means being unable to recall information or events from before the onset. Retro means backwards, so it reaches back into the past. The person can usually still learn new information. Anterograde amnesia means being unable to form new long-term memories after the onset. The person can usually still recall events from before. A famous case is HM, who could not form new long-term memories after brain surgery in nineteen fifty-three. A question describes a test. You decide whether it is about the past or about new learning, define the type of amnesia, and predict the result on that test.
-
-Method. Step one: decide whether the test is about the past, before onset, or about new learning after onset. Step two: define the type of amnesia in the question. Step three: predict the result on the test, using its details. The clue is when the information was learned. Old information from before the onset is a problem in retrograde amnesia. New information since the onset is a problem in anterograde amnesia. The trap is saying the person forgets everything. Only one direction is lost. A retrograde patient can still learn. An anterograde patient still remembers the past.
-
-Worked example. Here is a real exam question. Ivana tests a patient who may have retrograde amnesia from the last six months. She shows twenty photographs of famous people, who were in the news for five years before the test. We explain what she is likely to find. Two marks. First the clue. The faces were in the news for five years before the test. The amnesia started six months ago. So most faces were learned before the onset. Step one: define it. Retrograde amnesia means losing memories of information and events from before the amnesia began. Step two: predict. Ivana is likely to find the patient fails to recognise many of the twenty faces, especially those known before the amnesia began. A tempting wrong route is to say the patient cannot learn new faces. Reject it. That is anterograde amnesia. This test is about old memories. Now write it out. The definition, then the prediction. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is swapping the two types. Retrograde is losing the past. Anterograde is being unable to make new memories.
-
-Your turn. Now you try. Lucía's partner hit their head and has been confused since. A psychologist gives them ten news events from social media since the fall, and asks them to recall what they can. Explain what the psychologist is likely to find if the partner has anterograde amnesia. Write your answer, then choose Continue to Answer.
-
-Answer. Anterograde amnesia means being unable to form new long-term memories after the onset. The news events all happened after the fall. So the partner will recall little or nothing about them. The common wrong answer says the partner will forget events from before the fall. That describes retrograde amnesia, so it loses the mark. So decide past or new, define the type, and predict the result on the named test.
+Think of a boy who falls off his bike and bumps his head. After that, some memories are missing. Which ones? Memory loss like this is called amnesia.
+The moment the problem starts is called the onset. Picture a line of time. On one side is everything before the bump. On the other side is everything after it.
+Losing the old memories is retrograde amnesia. Retro means backwards. In the exam, you write: difficulty recalling events prior to the onset. Prior means before.
+Now the other way. The boy meets a new teacher after the bump. Next day, he has no idea who she is. This is anterograde amnesia.
+In the exam, you write: cannot form new memories since the onset. Form means make.
+A famous real case is a man known as H M. After brain surgery in nineteen fifty-three, he could not form new long-term memories. But he could still remember things from before. So with amnesia, not everything goes.
+Copy these two, side by side. Retrograde. Cannot remember information and events from before the onset.
+Anterograde. Cannot form new memories since the onset.
+Step one. Look at the test. Is it about old things from the past, or new things after the onset?
+Step two. Define the type of amnesia in the question.
+Step three. Predict what happens on that exact test, like faces, or news events.
+Exam trap! Do not swap them. Retrograde loses the past. Anterograde cannot make new memories.
+And do not write that the person forgets everything. Only one side is lost.
+A real exam question, June twenty twenty-three, Paper one. Ivana's patient may have retrograde amnesia from the past six months. She shows photographs of famous people from a five year period. Explain what Ivana is likely to find. Two marks.
+Old faces, from the past. So this is memory before the onset. Define it first. Then say she will find the patient struggles to recognise the faces.
+Now give a reason that fits this test. Those people were in the news before this problem began. So those are the memories she would expect to be lost.
+Now see the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-five, Paper one. Lucía's partner has had a fall and hit their head. A psychologist asks about news events since the fall. Explain what is likely to be found if the partner has anterograde amnesia. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. First, define it. Anterograde amnesia is where a person cannot form new memories since the onset.
+Then predict. The partner will be unable to recall the ten news events, because they happened since the fall.
+Remember. Retrograde, before the onset. Anterograde, no new memories after it.
